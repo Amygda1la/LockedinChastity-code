@@ -3,9 +3,9 @@ label new_content:
  "heya"
  menu:
 
-  "Sissy route":
+  "Sissy route (New)":
    $sissy = True
-   jump catselfie
+   jump jamie_cheater
 
   "NTR route":
    $netorare = True
@@ -15,9 +15,9 @@ label new_content:
    $netorase = True
    jump gaming_time
 
-  "Yelena route":
+  "Yelena route (New)":
    $yelena = True
-   jump yelena_island
+   jump yelena_summer
 
   "Branch Select":
    jump branching

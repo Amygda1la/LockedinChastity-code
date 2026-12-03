@@ -227,9 +227,6 @@ style frame:
 ################################################################################################################
 ################################################################################################################
 
-
-
-
 default text_hidden = False
 
 
@@ -239,17 +236,18 @@ transform hide_say:
 
 
 
-screen say(who, what, outline_color = "#000000"):
+screen say(who, what, character_color = "#000000"):
     style_prefix "say"
+    # text "[renpy.get_image_bounds('kim')]"
+
+     
     window:
         id "window"
         if text_hidden:
          at hide_say
         window:
          style "text_outline"
-         # background Transform(Frame("gui/in_game_gui/textbox_outline1.webp",44, 44, tile = True), matrixcolor=ColorizeMatrix(outline_color, outline_color))
          background Transform(Frame("gui/in_game_gui/textbox_outline2.webp",44, 44, tile = False))
-
          # foreground backgrounTransform(Frame("gui/in_game_gui/textbox_fill_frame.webp", 44, 44), alpha = 0.7)
          $text_len = len(renpy.filter_text_tags(what, allow=[]))
          window:
@@ -267,15 +265,16 @@ screen say(who, what, outline_color = "#000000"):
            Transform(Frame("gui/in_game_gui/namebox_fill.webp",15,15), alpha=1),
            Frame("gui/in_game_gui/namebox_outline.webp", 15, 15))
           text who id "who":
-           color "#000000"
-           kerning 1.5
+            color "#000000"
+            kerning 1.5
+            outlines [(1, "#ababab",2,2)]
+
          # add "gui/in_game_gui/textbox_arrow1.webp" at transform:
          #  pos (365,-10)
 
 
         # window:
         #  style "text_outline"
-        #  # background Transform(Frame("gui/in_game_gui/textbox_outline1.webp",44, 44, tile = True), matrixcolor=ColorizeMatrix(outline_color, outline_color))
         #  background Transform(Frame("gui/in_game_gui/textbox_outline1.webp",44, 44, tile = True))
 
         #  # foreground backgrounTransform(Frame("gui/in_game_gui/textbox_fill_frame.webp", 44, 44), alpha = 0.7)
@@ -294,7 +293,6 @@ screen say(who, what, outline_color = "#000000"):
         ###############standart textbox########################
         #   window:
         #  style "text_outline"
-        #  background Transform(Frame("gui/in_game_gui/textbox_outline2.webp",44, 44, tile = False), matrixcolor=ColorizeMatrix(outline_color, outline_color))
         #  # foreground backgrounTransform(Frame("gui/in_game_gui/textbox_fill_frame.webp", 44, 44), alpha = 0.7)
         #  $text_len = len(renpy.filter_text_tags(what, allow=[]))
         #  window:
@@ -316,7 +314,7 @@ screen say(who, what, outline_color = "#000000"):
     ## phone variant - there's no room.
     # if not renpy.variant("small"):
     #     add SideImage() xalign 0.0 yalign 1.0
-screen say(who, what, outline_color="#000000"):
+screen say(who, what, character_color="#000000"):
     variant "small"
     style_prefix "say"
 
@@ -329,7 +327,7 @@ screen say(who, what, outline_color="#000000"):
 
         if who is not None:
             text who id "who":
-                color outline_color
+                color character_color
                 xpos 0.07
                 ypos 0.09
 
@@ -363,7 +361,6 @@ style namebox:
     xpos gui.name_xpos_pc
     ypos gui.name_ypos_pc
     padding gui.namebox_borders_pc.padding
-    # background Transform(Frame("gui/in_game_gui/textbox_outline2.webp",44, 44, tile = True), matrixcolor=ColorizeMatrix(outline_color, outline_color))
 
 
 

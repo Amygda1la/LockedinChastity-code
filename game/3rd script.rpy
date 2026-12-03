@@ -274,13 +274,6 @@ label animated_shit:
             pause 0.6
             repeat
 
-                image tv ntr 1:
-            "tv tease 9"
-            pause 0.5
-            "tv tease 10"
-            pause 0.6
-            repeat
-
         image tv ntrs 1:
             "tv tease 7"
             pause 0.5
@@ -302,6 +295,148 @@ label animated_shit:
             pause 0.6
             repeat
 
+
+    image jamie bed sex 1:
+        "jamie casual 1"
+        pause 0.2
+        "jamie casual 2"
+        pause 0.2
+        "jamie casual 3"
+        pause 0.3
+        repeat
+
+    image jamie bed sex 2:
+        "jamie casual 1"
+        pause 0.1
+        "jamie casual 2"
+        pause 0.1
+        "jamie casual 3"
+        pause 0.2
+        repeat
+
+    image jamie first will 1:
+        "jamie first take 2"
+        pause 0.2
+        "jamie first take 3"
+        pause 0.2
+        "jamie first take 4"
+        pause 0.3
+        repeat
+
+    image jamie first will 2:
+        "jamie first take 5"
+        pause 0.1
+        "jamie first take 6"
+        pause 0.1
+        "jamie first take 7"
+        pause 0.2
+        repeat
+
+    image jamie forest seggs 1:
+        "jamie forest 1"
+        pause 0.2
+        "jamie forest 2"
+        pause 0.2
+        "jamie forest 3"
+        pause 0.3
+        repeat
+
+    image jamie forest seggs 2:
+        "jamie forest 4"
+        pause 0.2
+        "jamie forest 5"
+        pause 0.2
+        "jamie forest 6"
+        pause 0.3
+        repeat
+
+    image jamie first gape 1:
+        "jamie gape 1"
+        pause 0.2
+        "jamie gape 2"
+        pause 0.2
+        "jamie gape 3"
+        pause 0.3
+        repeat
+
+    image jamie first gape 2:
+        "jamie gape 4"
+        pause 0.2
+        "jamie gape 5"
+        pause 0.2
+        "jamie gape 6"
+        pause 0.3
+        repeat
+
+    image jamie vacuum 1:
+        "jamie real bj 5"
+        pause 0.2
+        "jamie real bj 6"
+        pause 0.2
+        "jamie real bj 7"
+        pause 0.3
+        repeat
+
+    image jamie vacuum 2:
+        "jamie real bj 5"
+        pause 0.1
+        "jamie real bj 6"
+        pause 0.1
+        "jamie real bj 7"
+        pause 0.2
+        repeat
+
+    image jamie will bath 1:
+        "jamie shower fuck 1"
+        pause 0.2
+        "jamie shower fuck 2"
+        pause 0.2
+        "jamie shower fuck 3"
+        pause 0.3
+        repeat
+
+    image cruel kim 1:
+        "kim pumpin 1"
+        pause 0.2
+        "kim pumpin 2"
+        pause 0.2
+        "kim pumpin 3"
+        pause 0.3
+        repeat
+
+    image cruel kim 2:
+        "kim pumpin 4"
+        pause 0.5
+        "kim pumpin 5"
+        pause 0.6
+        repeat
+
+    image cruel kim 3:
+        "kim pumpin 6"
+        pause 0.1
+        "kim pumpin 7"
+        pause 0.1
+        "kim pumpin 8"
+        pause 0.2
+        repeat
+
+    image kim bobbin 1:
+        "kim bj ignore 2"
+        pause 0.2
+        "kim bj ignore 3"
+        pause 0.2
+        "kim bj ignore 4"
+        pause 0.3
+        repeat
+
+    image kim bobbin 2:
+        "kim bj ignore 2"
+        pause 0.1
+        "kim bj ignore 3"
+        pause 0.1
+        "kim bj ignore 4"
+        pause 0.2
+        repeat
 
 
 
@@ -510,7 +645,6 @@ label catselfie:
     w "And I'm sure your future fans would love it"
 
     j "N-ngh....fine"
-    # $persistent.unlocked_gallery_scenes.add(153)
     scene push down 1
 
     "I lay down on the bed, and then William gets on top"
@@ -1193,7 +1327,6 @@ label tcg_cont:
     w "I hope you die, my shitty master"
 
     j "Oh fuck off, haha"
-    # $persistent.unlocked_gallery_scenes.add(154)
     scene hex 2
 
     "I approach my opponent named Hex"
@@ -1265,7 +1398,6 @@ label tcg_cont:
     n1 "*O-oh... thank you m'lady, I had a fun time playing against you too, but alas our time has to be cut short. I have to proceed to my next opponent"
 
     j "Fufu~ See you later --! Hope to see you soon~!"
-    # $persistent.unlocked_gallery_scenes.add(155)
     scene twist 1
 
     "Hex goes away, and another one takes his place"
@@ -1337,7 +1469,6 @@ label tcg_cont:
     w "Haha so you lost your last one too?"
 
     j "Yeahhh, the guy was too good, or I don't know, maybe I'm just washed"
-    # $persistent.unlocked_gallery_scenes.add(156)
     scene tcg jamie 3
 
     "...."
@@ -1541,7 +1672,6 @@ label tcg_cont:
     "I've already come this far, fuck it!!"
 
     n3 "OKay, get ready~"
-    # $persistent.unlocked_gallery_scenes.add(157)
     scene jamie will diner 1
 
     "William cups my chin and pulls me close, his face inching closer and closer towards me"
@@ -1790,7 +1920,6 @@ label wplaps:
     k "Well, that's just the first part"
 
     j "Oh, boy..."
-    # $persistent.unlocked_gallery_scenes.add(158)
     scene jamie vibe 3
 
     "Kim, lays on top of me and aims a vibrator at my caged cock"
@@ -1949,7 +2078,6 @@ label wplaps:
     scene black
 
     "*slap* *slap*"
-    # $persistent.unlocked_gallery_scenes.add(159)
     scene jamie plap 2
 
     j "A-ahnn~!!!!"
@@ -2349,7 +2477,6 @@ label rocknstone:
     w "It's no about size man, it's about motion of the ocean"
 
     j "Yeah yeah"
-    # $persistent.unlocked_gallery_scenes.add(160)
     scene jamie frott cage
 
     "I take off the cage with the spare key Kim gave me in case of emergencies"
@@ -2922,7 +3049,6 @@ label kim_punishment:
     "Kim wears hers on easily, while I take a bit of time"
 
     "Kim even had to help me since I'm not used to it, and eventually I get done changing"
-    # $persistent.unlocked_gallery_scenes.add(161)
     scene jamie mirror lingerie
 
     k "Look, aren't we cute~?"
@@ -3413,7 +3539,6 @@ label axe:
     "Snother person sits beside the lady, this time someone with a professional camera"
 
     "O-oh god"
-    # $persistent.unlocked_gallery_scenes.add(162)
     scene raven pic 1
 
     "I pose starting with a peace sign"
@@ -3841,7 +3966,6 @@ label axe:
     w "Jamie...*chu*"
 
     "I open my eyes and..."
-    # $persistent.unlocked_gallery_scenes.add(163)
     scene jamie will smooch
 
     "I find myself with my arms around Will, my mouth against his"
@@ -3852,13 +3976,9 @@ label axe:
 
     w "Jamie..."
 
-    "Suddenly I hear a door opening"
-
-    k "J-Jamie?"
-
     stop music
 
-    jump goodbye
+    jump jamie_cheater
 
 
 
@@ -4028,7 +4148,6 @@ label kim_touch:
     scene black
 
     "........."
-    # $persistent.unlocked_gallery_scenes.add(164)
     scene nelson 1
 
     k "Mnghhh..."
@@ -4259,7 +4378,6 @@ label kim_touch:
 
 
     "The bed creaks, as if its crying, that it is about to break"
-    # $persistent.unlocked_gallery_scenes.add(165)
     scene pronebone 1
     scene kimmie pronebone 1
 
@@ -4353,7 +4471,6 @@ label kim_touch:
     "But suddenly someone knocks on the door"
 
     "William gets up and opens the door, not caring even if he's in his naked form"
-    # $persistent.unlocked_gallery_scenes.add(166)
     scene kim succumb 1
 
     j "Oh..."
@@ -4503,7 +4620,6 @@ label jamie_delivery_2:
     "Okay so there's no moaning..."
 
     "I knocked on the door and..."
-    # $persistent.unlocked_gallery_scenes.add(166)
     scene kim succumb 1
 
     w "Hm?"
@@ -4699,7 +4815,6 @@ label tv_tease:
     k "Hehe, anyways... wanna start?"
 
     j "M-mmhmm..."
-    # $persistent.unlocked_gallery_scenes.add(167)
     scene tv tease 1
 
     "Kim presses the play button...And it shows Kim in a hotel bathroom"
@@ -4846,7 +4961,6 @@ label tv_tease_hand:
     k "Jealous? ...Angry? or..... Excited~?"
 
     j "N-nghh, I-I don't.. know"
-    # $persistent.unlocked_gallery_scenes.add(168)
     scene tv tease 9
     scene tv ntr 1
 
@@ -5273,7 +5387,6 @@ label tv_tease_no_hand:
     k "Jealous? ...Angry? or..... Excited~?"
 
     j "N-nghh, I-I don't.. know"
-    # $persistent.unlocked_gallery_scenes.add(169)
     scene tv tease 7
     scene tv ntrs 1
 
@@ -5852,7 +5965,6 @@ label jamie_witnesses:
     hide kim
 
     "She gives me one last kiss on the cheek before she lets go of my hand and leaves my touch"
-    # $persistent.unlocked_gallery_scenes.add(170)
     scene will flex 1
 
     "She then slowly walks to Mike, his massive body towering over hers..."
@@ -5880,7 +5992,6 @@ label jamie_witnesses:
     d "Mnnnfggh~~ ...hmphh~ *chu*"
 
     r1 "You ladies ready?"
-    # $persistent.unlocked_gallery_scenes.add(171)
     scene jamie help 1
 
     "Kim lays down and spreads her legs... Mike then gets on top, his dark massive body looming over her"
@@ -6122,7 +6233,6 @@ label jamie_witnesses:
     scene black
 
     "..."
-    # $persistent.unlocked_gallery_scenes.add(172)
     scene diane jamie watch 1
 
     "Diane gets on all fours, and I finally get to look closely at her face..."
@@ -6740,7 +6850,6 @@ label diane_wwe:
     "She crawls on the bed, coming face to face with Will"
 
     "But before Will can kiss her, she turns around... Showing him her backside instead"
-    # $persistent.unlocked_gallery_scenes.add(173)
     scene diane will 69 1
 
     w "Woah, I like this view... Damn old lady, when'd you learn this?"
@@ -6843,7 +6952,6 @@ label diane_wwe:
     w "Ohhh taking control again?"
 
     d "S-stay down there..."
-    # $persistent.unlocked_gallery_scenes.add(174)
     scene diane horsey 1
 
     "Diane raises her hips... Her pussy lips touching the tip of his massive cock"
@@ -7356,7 +7464,6 @@ label yelena_date_starto:
     j "I know"
 
     y "Fufu~"
-    # $persistent.unlocked_gallery_scenes.add(175)
     scene yelena dressup 1
 
     "The curtain slides off, and she reveals herself"
@@ -7600,7 +7707,6 @@ label yelena_date_starto:
     y "Jamie...I have someone spying on your house right now, and this is what is going on currently"
 
     "Yelena shows me her phone again"
-    # $persistent.unlocked_gallery_scenes.add(176)
     scene diane hiyah 1
     scene diane uma 1
 
@@ -7741,7 +7847,11 @@ label entropy_ntr:
 
     stop music
 
-    jump goodbye
+    if yelena:
+        jump lucifer
+
+    if netorare:
+        jump goodbye
 
 
 label entropy_nts:
@@ -7858,7 +7968,6 @@ label jamie_finds_out:
     scene black
 
     "..."
-    # $persistent.unlocked_gallery_scenes.add(177)
     scene kim diane throatswab 1
 
     "William rests his cock against Diane's face"
@@ -8121,7 +8230,6 @@ label jamie_finds_out:
 
     d "NGNHHH~!! GHNHHHH~!!! Nhnghhhhh~"
 
-    # $persistent.unlocked_gallery_scenes.add(178)
     scene kim cheating whore 3
 
     k "Nghhffh~ *chu* Nghhh~!!!"
@@ -8146,7 +8254,7 @@ label jamie_finds_out:
 
     scene kim submitting to will 1
 
-    play moan "audio/kim kiss moan.wav" volume 1.0
+    play moan "audio/kim kiss moan.ogg" volume 1.0
 
     play squelch "audio/fingering1.mp3" volume 8.0
 
@@ -8237,10 +8345,3821 @@ label jamie_finds_out:
     j "K-Kim?"
 
     stop music
+    if yelena:
+        jump lucifer
 
     jump goodbye
 
+# new stuff
+label jamie_cheater:
 
+    scene jamie will smooch
+
+    "I find my arms around Will, and my mouth pressing against his"
+
+    j "W-wait... Will?"
+
+    j "What are you- Mmph~"
+
+    "William kisses me again..."
+
+    "I should push him away... But... I can't!"
+
+    "I don't know if it's the alcohol in my system or something else but..."
+
+    "Something about his lips feel...good?"
+
+    j "Mmff~ W-wait... Ahh~"
+
+    "Will doesn't stop... His tongue suddenly wraps mine"
+
+    j "Hnnghh...*chu*"
+
+    "I get lost between his embrace... It's as if time slowed down to a halt"
+
+    "*Creak*"
+
+    "The door to my room opens..."
+
+    scene characterroom night
+
+    show kim necklace worried
+
+    k "J-Jamie?"
+
+    j "H-huh?"
+
+    "My vision is blurry...  But it's enough to make out the figure who suddenly entered..."
+
+    "It's Kim"
+
+    k "W-what are you two...doing?"
+
+    j "Kim... no wait!"
+
+    show kim ntear
+
+    k "A-are you cheating on me!?"
+
+    j "No wait t-this isn't!"
+
+    show kim ntantrum
+
+    k "Y-You're such an asshole!"
+
+    j "Kim no!!"
+
+    scene characterroom night
+
+    "Kim then slams the door and leaves"
+
+    "I get off the bed, pushing Will away... But the moment my foot touches the floor... I immediately stumble and fall flat to my face"
+
+    w "J-Jamie!"
+
+    scene black
+
+    "William's voice is the last thing I hear before I completely black out"
+
+    "...................."
+
+    scene characterroom morning
+
+    "The morning comes and my head feels like it's about to burst"
+
+    "I get out of the bed, still wearing the Raven costume I had yesterday"
+
+    j "Nghh..."
+
+    "I try my best to remember last night's events"
+
+    j "Ughh... W-what happened?"
+
+    "I was drinking with Kim and... I-"
+
+    "I suddenly remember..."
+
+    "The details are still hazy but... I remember Will kissing...me"
+
+    "And then Kim saw us... Was that real?"
+
+    j "Shit..."
+
+    "After I remove my costume and wear my usual, I go outside..."
+
+    scene hallway
+
+    show diane
+
+    d "Oh, you're awake"
+
+    j "Ugh... m-my head hurts"
+
+    d "It's because you apparently drank a lot last night. I didn't even know you had it in you, haha"
+
+    j "Y-yeah... Umm, do you know where Will is?"
+
+    show diane confused
+
+    d "Oh he already left earlier, why?"
+
+    j "N-nothing! Anyways, I'm gonna go to Kim's place for a bit"
+
+    d "Wait, don't you wanna eat breakfa- Ah, oh well..."
+
+    "I walk past Mom and leave"
+
+    scene park morning
+
+    ".............................."
+
+    play music "audio/calm.ogg" volume 0.3
+
+    scene house
+
+    "I walk as fast as I can, trying to reach Kim's house until I finally arrive"
+
+    j "Here it goes"
+
+    "I hastily ring the doorbell"
+
+    j "Kim!?"
+
+    "I call out her name, but I hear nothing"
+
+    "I ring the doorbell, and call out to her again"
+
+    j "KIM!?"
+
+    "Finally, I hear someone inside and then... She opens the door"
+
+    show kim necklace pissed
+
+    k "What do you want?"
+
+    j "Kim, I-"
+
+    show kim necklace mad
+
+    k "Shut up you fucking cheater!"
+
+    j "W-wait but..."
+
+    show kim necklace angry
+
+    k "AND DON'T COME HERE AGAIN!"
+
+    hide kim
+
+    "She then slams the door on me"
+
+    j "B-but...Kim!"
+
+    "..........."
+
+    "She won't answer"
+
+    j "Kim..."
+
+    "My eyes start to swell up as tears run along my face"
+
+    j "W-why is this h-happening to me? *sob*"
+
+    "Nothing I say will make her come down and talk to me"
+
+    "I look at the door once more... and then I turn around and walk away"
+
+    scene black
+
+    "......................"
+
+    "3 days later"
+
+
+
+    scene livingroom day
+
+
+    "Diane and Will are eating at the table"
+
+    show diane confused at left
+
+    show will sweat n
+
+    d "It's been 3 days and he hasn't come down, did something happen?"
+
+    show will sweat shy
+
+    w "U-Uh, I don't know. Isn't that normal?"
+
+    d "Yeah, but he comes down to eat... I wonder if something happened with Kim"
+
+    w "W-why do you say that?"
+
+    d "She usually stops by, but... She hasn't even checked on him..."
+
+    w "You try talking to him?"
+
+    d "I did, but he doesn't answer..."
+
+    d "So I've been leaving food in front of the door"
+
+    w "Hmmm...."
+
+    d "Why don't you try? Maybe he'd talk to you"
+
+    show will sweat aw
+
+    w "Me?"
+
+    d "Bring this food up to him, I'll go wash the dishes"
+
+    show will sweat sad
+
+    w "Sure...thing"
+
+    hide diane
+
+    "Diane then gets up and walks away with the plates"
+
+    w "...."
+
+    "..."
+
+    "......"
+
+    scene characterroom night
+
+    stop music
+
+    play ambience "audio/ambience clock.mp3" fadein 1.0 volume 1.0
+
+    j "*sniffle* K-Kim..."
+
+    "I lay down on the floor, crying in misery"
+
+    "I've tried calling Kim multiple times for the past 3 days, but she wouldn't answer"
+
+    "She probably blocked my number. I even tried texting her in different apps"
+
+    "But she even blocked me on there too"
+
+    j "D-dammit... W-why did that happen?"
+
+    j "Why did Will even kiss me? I should've stopped him but... Why didn't I do it?"
+
+    "I cry harder, but the tears won't even come out anymore..."
+
+    "Everything hurts... I don't even have the energy to move"
+
+    "It doesn't help that I haven't taken off the cage"
+
+    "I do have a spare key but... A part of me doesn't wanna do it"
+
+    "Like some sort of punishment for my wrongdoings"
+
+    j "Kim...*sniff*"
+
+    "She's always been so good to me..."
+
+    "But all I do is fucking things up"
+
+    "I'm such a fucking loser... I'm an idiot"
+
+    "I don't even deserve her... But she chose a stupid idiot like me"
+
+    j "*sniffle* I fucking hate myself...."
+
+    "I curl into a ball again and cry"
+
+    "....."
+
+    "I hear a knock on the door"
+
+    w "Y-yo"
+
+    "It's Will... Should I answer?"
+
+    w "I-I wanna talk man... Can you answer the door?"
+
+    "I should feel anger towards him, but I can't"
+
+    "I'm so stupid... Why do I feel bad for not answering the door?"
+
+    "What is wrong with me?"
+
+    j "..."
+
+    w "I... I'm sorry for what happened Jamie..."
+
+    w "I fucked up big time..."
+
+    w "*sigh* I'm terrible at this shit"
+
+    j "....."
+
+    w "Uhm... I'm gonna leave this food here... Don't forget to eat, okay?"
+
+    j "....Nghh..."
+
+    scene black
+
+    play ambience "audio/ambience school crowd.mp3" fadein 1.0 volume 1.0
+
+    play music "audio/happy jazz 2.mp3" volume 0.3
+
+    "A week later"
+
+    "Classes are back again..."
+
+    scene schoolback morning
+
+    "It was difficult to muster up the energy and get out of bed..."
+
+    "I must probably look like crap... Even more than before"
+
+    b "Yoohoo~"
+
+    "A grating voice comes from behind me"
+
+    show alex v
+
+    show millie casual at right
+
+    a "Bad bitches coming through~"
+
+    h "Will you stop being so loud?"
+
+    a "That's like asking a fly, not to fly"
+
+    show millie casual smile
+
+    h "So you're a fly then? Go and rub your hands together"
+
+    a "Hmmm"
+
+    "Alex rubs her hands together like a fly"
+
+    h "Eh, it's giving more of a... Scheming villain"
+
+    a "Mwahahaha, all your bases are belong to us!"
+
+    h "What are you, 45?"
+
+    show alex vmad
+
+    a "Hey you got the reference too! So you're just and unc like me"
+
+    show millie casual smile
+
+    h "Anyways, hi Jamie... Sorry for letting Alex ruin your morning"
+
+    a "Me? Look at him... I don't think I could've ruined his morning even more, sheesh"
+
+    h "Yeah, you're right... He does look a bit..."
+
+    show alex v
+
+    a "Fucked up?"
+
+    h "Yeah..."
+
+    j "I'm here you know"
+
+    a "Sorry, it's just easy to ignore your presence sometimes. Anyway, what's wrong with you? Did you sleep on top of a pea or something?"
+
+    h "The modern version of that story would be like... Sleeping on an airpod"
+
+    a "Ugh... I know right, I hate when that happens... So what happened to you?"
+
+    j "It's... a long story"
+
+    h "Also where's Kim?"
+
+    show alex vmad
+
+    a "Now that you mention it... She's not with you... Wait, did ya'll have a fight or something?"
+
+    j "Nghhh..."
+
+    show alex v
+
+    a "That's totally it!"
+
+    h "Oh no..."
+
+    a "Oh man, I thought this day wouldn't come... You and Kim are breaking up?"
+
+    j "N-nghh..."
+
+    a "You guys were together for so long"
+
+    h "Yeah, even before Alex turned into a total bitch"
+
+    a "H-hey!"
+
+    h "And we're not sure if they even broke up, right Jamie?"
+
+    j "I-I don't know either..."
+
+    a "Wait, isn't that Kim over there?"
+
+    hide alex
+
+    hide millie
+
+    play music "audio/malicious.mp3" volume 0.3
+
+    "I immediately turn to where Alex is pointing"
+
+    "She's right... Kim comes out of the classroom... I should approach her but.."
+
+    "Another man comes from behind her... He's fairly large and muscular"
+
+    "She has a big smile on her as she talks to him, the man is grinning from ear to ear"
+
+    "It's not just a face of happiness either, it's more of a devious smile"
+
+    "Kim spots me, her face instantly turning sour... Then she smiles"
+
+    "But not to me... Instead to the man next to her"
+
+    "She then grabs him by the arm and walks away with him"
+
+    show alex v
+
+    show millie casual at right
+
+    a "Ohhhh what was that?"
+
+    h "Seems like she's got a new someone"
+
+    j "N-no..."
+
+    a "Awwww poor Jamie... Cheer up buddy. There's plenty more fish in the sea"
+
+    h "*sigh* Alex, would you shut up? I'm sorry Jamie, but we should probably leave you alone for now... Now come here, you stupid bitch"
+
+    hide millie
+
+    show alex vmad
+
+    a "O-OW!!"
+
+    hide alex
+
+    "Millie grabs Alex by the ear and leaves"
+
+    j "Kim... Did she really leave me?"
+
+    scene schoolhallway1 morning
+
+    "The day goes by, and I attend my classes"
+
+    "It's useless however, My mind couldn't focus on the lessons"
+
+    "I felt nothing but despair all day... Especially as I kept seeing Kim hanging out with that guy"
+
+    "After that, I went home and immediately collapsed on the bed"
+
+    stop music
+
+    stop ambience
+    $ renpy.end_replay()
+    jump need_you_now
+
+label need_you_now:
+
+
+
+    scene livingroom midnight
+
+    "Another week goes by..."
+
+    "I've started coming out of the room, but only if I have to take a shower or get something outside"
+
+    "I still don't eat dinner and breakfast with the rest... Instead I just eat the stuff they leave out for me"
+
+    scene hallway night
+
+    "I come out in the middle of the night to drink water... As I go back to my room, I meet Will"
+
+    show will sweat n
+
+    w "O-oh, Jamie..."
+
+    j "Mnnghh...."
+
+    hide will
+
+    "I walk past Will, and enter my room"
+
+    scene characterroom night
+
+    w "W-wait, Jamie"
+
+    "He calls out to me, but I've already closed the door"
+
+    "I hear him sigh and then walk away"
+
+    j "I better go to bed"
+
+    "I check my phone, and immediately stand up straight"
+
+    j "I-it's Kim!"
+
+    "I immediately open the message"
+
+    k "\"Usual brunch place 9:00 AM\""
+
+    "Why would she text me a location? Does she wanna see me there?"
+
+    "Regardless, even if she doesn't show up... There's a chance, and I have to take that"
+
+    "I immediately go to sleep, determined to see her again"
+
+    play music "audio/calm.ogg" volume 0.3
+
+    scene brunch
+
+    "Fuck, I'm late!"
+
+    "I walk as fast as I can trying to reach our usual Brunch spot"
+
+    "And then I see her, sitting outside. There's no people around"
+
+    j "I-I'm sorry for being late!"
+
+    show kim necklace pissed
+
+    k "Hmph..."
+
+    "Kim looks disappointed"
+
+    show kim necklace insult
+
+    k "Maybe I should've just left..."
+
+    j "I'm sorry... I somehow forgot to set my alarm last night"
+
+    k "It's okay... You don't have to explain, I'm used to it anyway"
+
+    j "Nghh..."
+
+    show kim necklace mad
+
+    k "You always do this... Despite how hard I try to make this work for us, you always find a way to mess it up"
+
+    k "A-and... You-"
+
+    show kim necklace angry
+
+    k "You had the gall to cheat on me!"
+
+    j "I-I didn't!"
+
+    k "Then what was that then? You were all over him!"
+
+    j "I-I didn't know what I was doing, I was drunk!"
+
+    show kim necklace insult
+
+    k "....*sigh* Did you really just say that? Wow...."
+
+    k "You were drunk? That's your excuse?"
+
+    j "I-I..."
+
+    k "Did you think that just because I let you go on a date with a random stranger, that you're now allowed to cheat on me?"
+
+    j "N-no, it's not like that!"
+
+    k "Well it sure looked like it!!"
+
+    j "N-nghh....."
+
+    "Both of us become silent for a while..."
+
+    k "Did you like it?"
+
+    j "What?"
+
+    show kim necklace pissed
+
+    k "When he kissed you, did you like it?"
+
+    j "I-"
+
+    k "Don't lie to me..."
+
+    j "I-I... Yes"
+
+    show kim necklace angryo
+
+    k "I knew it..."
+
+    j "Nghh..."
+
+    "..........."
+
+    show kim necklace insult
+
+    k "Do you like him?"
+
+    j "..."
+
+    k "Jamie..."
+
+    j "I-I don't know..."
+
+    k "So you're not gonna be honest with me?"
+
+    j "I-I'm not lying! I... I really don't know"
+
+    j "My feelings inside are like.... a whirlwind... I'm a mess, and I don't know anymore!"
+
+    j "...You know how bad I am at this stuff..."
+
+    k "...I guess"
+
+    j "........"
+
+    show kim necklace sad
+
+    k "Mff... I don't know if I can trust you anymore"
+
+    j "D-do you want to break up?"
+
+    show kim ntantrum
+
+    k "Of course not, you idiot!"
+
+    k "I still love you, but it's not fair!!"
+
+    j "I'm sorry..."
+
+    j "I messed up... really bad. I know I keep fucking things up..."
+
+    j "But you still keep putting up with me"
+
+    j "I probably don't even deserve you, but... I-I'm willing to do everything for you to give me another chance!"
+
+    show kim nbreak
+
+    "Kim wipes away her tears"
+
+    k "It's not fair.... I don't wanna feel cheated"
+
+    k "I don't like feeling like a... a dumb freaking loser"
+
+    j "You're not... you're the best person I know"
+
+    k "Fine..."
+
+    "I feel a little bit of relief"
+
+    show kim necklace insult
+
+    k "Then let's have an open relationship"
+
+    j "W-what?"
+
+    k "You're willing to do anything, right? If you want me to trust you, then you're gonna have to trust me too"
+
+    k "I'll allow whatever it is you have going on with Will"
+
+    k "But...  you'll also let me be free to do whatever I want"
+
+    j "That's..."
+
+    k "You're having second thoughts? You think I'm just gonna start sleeping around? I'm just letting you know, I'm not that kind of girl"
+
+    j "I-I know..."
+
+    k "I just... I just wanna be given the option. I want things to be fair"
+
+    j "I-I understand"
+
+    k "So?"
+
+    j "If that's what makes you trust me again... I'll do it"
+
+    j "I'll do everything you want, just for you..."
+
+    show kim nbreak
+
+    k "*sniffle* Stupid..."
+
+    show kim ntear
+
+    j "Kim?"
+
+    show kim nwah
+
+    k "*sob* You're so freaking stupid!! WAAAAAHHHH!!!!"
+
+    j "Hey hey, I'm sorry, okay? Come here"
+
+    "I give Kim a hug"
+
+    k "*sniffle* You dummy! I missed you so much!"
+
+    j "Really?"
+
+    show kim ntantrum
+
+    k "OF COURSE!! All because you were so freaking stupid *sob*"
+
+    j "I'm sorry... I'll try to make things right from now on"
+
+    show kim ntear
+
+    k "*sob* You better! I want ice-cream. Lots and lots of ice-cream!"
+
+    j "Yeah, I'll buy you as much ice-cream you want"
+
+    show kim necklace cgrin
+    k "Hehehe yippie~!!"
+
+    stop music
+
+    jump meanie
+
+label meanie:
+
+    scene house night
+
+    "After Kim spent all my money on ice-cream and our date, we both walked home"
+
+    show kim necklace shy
+
+    j "So, I'm gonna go now"
+
+    k "What do you mean?"
+
+    j "Is there something else you need? Just letting you know that I ran out of money from all the ice-cream"
+
+    k "Yeah, well that serves you right! But... Don't you wanna come inside?"
+
+    j "I-I can come in?"
+
+    k "Well yeah, don't you wanna do freaky stuff? Make-up sex?"
+
+    j "T-that fast?"
+
+    k "I mean... if you don't wanna..."
+
+    j "I-I'll do it!"
+
+    k "Fufu~ then come in!"
+
+
+
+    play music "audio/sexy.mp3" volume 0.3
+
+    scene kimbed
+
+    k "Just so you know, we're not gonna do the normal freaky stuff"
+
+    j "What do you mean?"
+
+    k "Because you've been a naughty boy... Don't you think you deserve some punishment?"
+
+    j "W-well..."
+
+    k "It's only fair, isn't it?"
+
+    j "*gulp* O-okay..."
+
+    "Kim puts me in a wig again, probably to humiliate me..."
+
+    show jamie alt cage flustered
+
+    j "Nghh... H-hey... Say something"
+
+    k "Sorry it's just that...You're so cute"
+
+    j "T-thanks?"
+
+    k "You know... I kinda got jealous"
+
+    j "of what?"
+
+    k "When you were kissing Will, you looked so... pretty. I don't know why but I got really jealous"
+
+    k "I was angry but... a part of me found it a bit... hot?"
+
+    j "W-what?"
+
+    k "Shush... it's time for your punishment"
+
+    j "O-okay..."
+    scene kim pumpin 1
+    scene cruel kim 1
+
+
+    k "I'm surprised you barely took the cage off"
+
+    j "I found it kinda fitting... That's why I kept wearing it. As some kind of punishment, of sorts"
+
+    k "So how's it been being caged for weeks?"
+
+    j "It's... interesting. Moving around wasn't as difficult as I imagined"
+
+    k "Have you gotten used to it now?"
+
+    j "I guess so, it's not as bad as the first time"
+
+    k "Maybe you're a natural at it... Like you were meant to be a sissy"
+
+    j "N-no... that's"
+
+    k "I saw you staring at me, when I was with that guy"
+
+    k "I saw how jealous you looked... It was quite satisfying"
+
+    j "I-I was just hurt, that's all"
+
+    k "Yeah, but I bet you secretly liked it too"
+
+    j "W-what?"
+
+    k "Come on... We know what your tastes are, baby~"
+
+    k "I bet your caged little cock twitched when he was getting really familiar with me"
+
+    j "N-nghhh..."
+
+    k "That gives me an idea... since we're in an open relationship now, maybe I should hit him up"
+
+    j "B-but..."
+
+    k "Just me and him... while I leave you here locked"
+
+    j "Hah...h-hah...hah..."
+
+    k "I bet you'd like that, wouldn't you?"
+
+    j "Nghh...p-please"
+
+    k "I'm just kidding~ I was just talking to that guy to mess with you"
+
+    k "But still... you're such a pervert~"
+
+    j "S-shit..."
+
+    k "Oh you look so pathetic right now... I kinda like it"
+
+    k "I really love teasing you.. I love making your imagination run really really wild~"
+
+    k "Imagine it baby~ Imagine his massive body right on top of me..."
+
+    j "H-hah...hah..hah~"
+
+
+    k "Poor you, you've been backed up for weeks..."
+
+    k "I bet you wanna stroke your cock so bad, don't you?"
+
+    k "Stroke it up and down, up and down.. and up~!"
+
+    j "F-fuck..."
+
+    k "You looking at my hands? Yeah imagine it.... up, down, up, down, and up~"
+
+    scene cruel kim 2
+
+    k "But... hmmm with a tiny cock like yours... it would be this instead"
+
+    k "Womp womp~ Hahahahha~!!! So freaking pathetic"
+
+    j "*sob* Mnghhh"
+
+    k "Tiny tiny tiny~ So freaking tiny~"
+
+    k "You can't do anything but do this... pathetic little pumps"
+
+    k "Compared to him though... I bet his cock is like super massive"
+
+    scene cruel kim 1
+
+    k "He would be like this... yeah... Looooong slow strokes"
+
+    j "H-hah...hah..."
+
+    k "Imagine it, my hands running up and down his shaft~"
+
+    k "My fingers squeezing his pulsing veins"
+
+    k "Ahh... so freaking big~"
+
+    j "S-shit... "
+
+    k "Mfff~ You gonna cum?"
+
+    k "Go ahead... imagine it~ Me serving another guy"
+
+    k "Pump... pump...pump"
+
+    j "I-I'm gonna...c-cum"
+
+    k "Fufufu~ pump...pump....pump~"
+
+    k "Up and down...up and down..."
+
+    k "Up and down...up and down his massive shaft~"
+
+    k "And then I'll feel his massive cock throb between my hands...and mmmf~"
+
+    scene kim pumpin 8
+
+    j "Oh god..."
+
+    k "He'll explode and spurt so much cum! It'll run down my fingers.... Down to my arms... Maybe he'll even cover up my face~"
+
+    k "Can you picture it? My face covered in cum~?"
+
+    j "N-nghhh~!!!"
+
+    "I couldn't take her teasing any much longer, and I spurt on my cage"
+
+    scene kim pumpin 9
+
+    k "Oh my, that's quite a tiny load~"
+
+    k "And wow... You managed to cum just by imagination~ Jeez... so pathetic~"
+
+    j "I-I'm not... pathetic *sob*"
+
+    "Kim looks at me with a devious smile..."
+
+    k "What, did you expect the caring Kim to come out now?"
+
+    j "Yeah..."
+
+    k "Not yet, I have to punish you more after all"
+
+    k "But knowing you, I think you'd actually like this part"
+
+    j "What do you mean?"
+
+
+
+
+    scene black
+
+    play squelch "audio/fingering1.mp3" volume 8.0
+
+    ".................."
+    scene jamie gape 1
+    scene jamie first gape 1
+
+    j "Nghhh... f-fuck~!!!"
+
+    k "Nghh nghh~~!! You like that, baby?"
+
+    j "Y-yes~!"
+
+    k "You wanted to be a girl so bad, right? You better take it like a good girl then~!"
+
+    j "Y-yes~!!"
+
+    k "Come on, moan louder~!!"
+
+    j "N-nghh~!!"
+
+    k "Come on baby! you want this cock so badly, don't you?"
+
+    k "Does it feel good? come on... tell me Jamie"
+
+    j "I-it's so deep, i-inside me!"
+
+    j "It's hitting my... s-sensitive spots!"
+
+    k "You're caged up like a slut, you're moaning like a slut, and you're taking this dick good like a slut... What does that make you, huh?"
+
+    j "I-I'm.. hahh..h-hah...fuck~!"
+
+    k "Come on baby, answer me... tell mommy what you are~!"
+
+    j "I-I'm a slut!! I'm a good little sissy slut~!!!"
+
+    scene jamie first gape 2
+
+    k "Good answer~!!"
+
+    j "O-oh god~!! s-slow down!"
+
+    k "You don't get to tell mommy what to do... I'm gonna fuck your naughty hole until you stop being a disobedient slut!"
+
+    j "H-hnghhh fuck...fuckk  I-I'm gonna cum!"
+
+    k "Yes!! Yes! Yes!!! Cum for me~!!"
+
+    j "Hgngghhh~!!!!"
+
+    scene jamie gape 7
+
+    stop squelch
+
+    play coom "audio/spurt.mp3" volume 0.5
+
+    "My body convulses intensely as I reach my limit"
+
+    "And little bits of cum leak from my cage"
+
+    stop coom
+
+    scene kimbed
+
+    show kim necklace nshy
+
+    "My sweaty body slumps over the bed, as I try to catch my breath"
+
+    j "Hah....h-hah....hah.."
+
+    k "Are you okay baby?"
+
+    j "Y-yeahh..hah....hah"
+
+    k "Fufu~ I think you've learned your lesson for now"
+
+    j "S-so uhh... does it mean my punishment's over?"
+
+    k "Yeah, but we'll of course have to do this more often"
+
+    j "Figures"
+
+    k "Awwww, you enjoyed it though, didn't you?"
+
+    j "Y-yeah... I enjoyed it"
+
+    show kim necklace ncgrin
+
+    k "Hehehe you should call me mommy or mistress in public"
+
+    j "W-wha!? What if other people hear us!"
+
+    k "Let them hear! That's what makes it fun, isn't it?"
+
+    j "Nghhh..."
+
+    stop music
+    $ renpy.end_replay()
+
+    jump will_sick
+label will_sick:
+
+    play music "audio/ponder.ogg" volume 0.3
+
+    scene kitchen
+
+    "Noon..."
+
+    "I finally get back home, and I see mom preparing something in the kitchen"
+
+    "What's that all about?"
+
+    show diane
+
+    d "Hmm? Oh you're here"
+
+    j "Is that soup?"
+
+    d "Mhmmm, it's for Will, I also made some tea"
+
+    j "Is he sick or something?"
+
+    d "Yes, apparently he caught a cold... Stupid boy, I told him to be careful around crowds"
+
+    j "Okay..."
+
+    hide diane
+
+    "Mom prepares the tray to care for Will..."
+
+    "Damn, she's never done that for me as far as I can remember"
+
+    "Every time I got sick, mom was always at work, so I always took care of my own"
+
+    show diane
+
+    d "I'm gonna take this upstairs, you go have your lunch..."
+
+    d "Oh by the way... I won't be home till late at night so you take care of Will, okay?"
+
+    j "... Sure"
+
+    "After I eat, I finally go back to my room"
+
+
+
+    scene characterroom night
+
+    "Night"
+
+    "After finishing a movie, I decide to walk out of my room and get some food"
+
+    scene hallway night
+
+    "I walk down the hall and hear Will having a coughing fit..."
+
+    j "Huh... so he really is sick"
+
+    scene livingroom night
+
+    "I go downstairs and make myself some Kimchi Egg fried rice"
+
+    "I try to eat while watching a youtube video but... I sometimes get interrupted by William barking in his room"
+
+    scene hallway night
+
+    "After I finish eating, I go upstairs... But I can't help but take a peek into his room"
+
+    "He just lays there breathing heavily, he's probably asleep"
+
+    "Mom should be taking care of him... But it's already 7:00 and she's still not here"
+
+    "Ah whatever... I'll just leave something for him. Hopefully he won't notice me"
+
+    scene kitchen
+
+    "I go back downstairs and make him some tea"
+
+    j "Stupid idiot getting sick..."
+
+
+
+    scene dianeroom
+
+    "I take a peek in his room and slowly open the door"
+
+    "I see his massive body slumped over covered in a blanket"
+
+    "Poor thing..."
+
+    "I walk inside carefully, trying not to wake him up"
+
+    "I then leave the tea by his side"
+
+    "As I turn around, I feel something grab my hand"
+
+    j "A-ah!"
+
+    show will sweat sad
+
+    w "J-Jamie..."
+
+    "William sits up"
+
+    j "You dumbass, stay down!"
+
+    w "Nahh..."
+
+    j "Nghh.. you idiot"
+
+    w "Don't go, please"
+
+    j "....F-fine... Here, I made you tea"
+
+    show will sweat shy
+
+    w "Haha... thanks"
+
+    "I hand over the tea to him and he takes a sip"
+
+    w "Fuck, that's good"
+
+    j "Okay slow down, or you're gonna spill everything"
+
+    w "Hey man, this shit's too good"
+
+    j "Pfft, whatever"
+
+    "........."
+
+    "An awkward silence comes between us...."
+
+    show will sweat sad
+
+    w "So uhh... how've you been?"
+
+    j "I guess I've been...alright?"
+
+    w "I heard you were going outside your room again, that's good"
+
+    j "Hahaha...yeah"
+
+    "...."
+
+    "....."
+
+    w "So uh... How are things between you and Kim?"
+
+    j "We just talked and... we're doing good"
+
+    j "It was a bit awkward talking to her after that... but we managed to work it out"
+
+    w "Yeah... I'm sorry for all that, about the kiss and all"
+
+    j "M-mnghh...yeah"
+
+    "..........."
+
+    ".............."
+
+    j "So... w-why'd you do it?"
+
+    w "T-the kiss?"
+
+    j "Yeah... "
+
+    w "I... I just couldn't help it"
+
+    j "Mff..."
+
+    "............."
+
+    "................."
+
+    j "So... I guess that means, after all this time... You still have feelings for me"
+
+    w "Yeah..."
+
+    j "You could've told me you know"
+
+    w "But I didn't wanna ruin our whole thing. I liked hanging out with you a lot"
+
+    j "I do too... but still you should've let me know... We could've avoided this mess"
+
+    j "Well... Deep down, a part of me probably knew... But for some reason, I always keep ignoring stuff until it finally slaps me in the face"
+
+    show will sweat shy
+
+    w "Nah, you're right... I should've stopped being such a pussy and told you outright. But you know how bad I am at this feelings shit"
+
+    j "Hahaha I know..."
+
+    w "So uh... what do you think?"
+
+    j "About what?"
+
+    w "About me... liking you and all"
+
+    j "Well... I appreciate it, but you know I already have Kim"
+
+    w "*sigh* I know... but at least this shit's finally out of my chest"
+
+    j "Haha, looks like another thing's out of your chest"
+
+    w "What?"
+
+    j "Your snot, stupid! Fufu~"
+
+    show will sweat grin
+
+    w "Ah fuck, you should've told me!"
+
+    j "Fufu~ Now you know how I feel"
+
+    w "Motherfucker..."
+
+    scene hallway night
+
+    show diane camp worried
+    "...."
+
+    d "...What the hell?"
+
+    stop music
+
+    jump sukiyaki
+
+label sukiyaki:
+
+    play music "audio/happy jazz.mp3" volume 0.3
+
+    scene brunch
+
+    show jamie baddie sad
+
+    show will sweat shy at right
+
+    j "Nghh...."
+
+    w "Uhh...you look pretty today. I love your you know, everything"
+
+    j "Wow, thanks I guess"
+
+    w "What? I'm just trying to give you a compliment"
+
+    j "Does that work on girls?"
+
+    show will sweat grin
+
+    w "Hell yeah, it's like a direct shot to their heart"
+
+    j "Oh right, I forgot you were a 6ft god with muscles on muscles... You don't even have to try"
+
+    w "Nah it's definitely because of my pickup lines"
+
+    show will sweat n
+
+    show kim necklace grin at left
+
+    k "Woot woot~"
+
+    show jamie baddie shy
+
+    j "H-hey Kim"
+
+    show kim necklace glad
+
+    k "Sorry, I had to stop by Otaku Box, they were selling this Maria figure for cheap!"
+
+    "Kim pulls out an anime figure from \"Heartless Angel Maria\" A new anime airing"
+
+    j "Huh... that's cool"
+
+    w "Sick"
+
+    show kim necklace worried
+
+    k "W-where's the enthusiasm, this was like $15! For a figure this size and detail. That's pretty cheap"
+
+    show jamie baddie n
+
+    j "And where are you gonna put that?"
+
+    show kim necklace cgrin
+
+    k "In my kitchen"
+
+    j "I guess that works"
+
+    show kim necklace o
+
+    k "Anyway, what's up with you both? Why do ya'll look so tense?"
+
+    show jamie baddie sad
+
+    j "Uhhh because... you know"
+
+    w "Yeah"
+
+    k "Hmm? Ohhhhh.... THAT thing"
+
+    w "Yup, that thing"
+
+    show kim necklace mad
+
+    k "The thing where you kissed my boyfriend?"
+
+    show will sweat aw
+
+    j "!!"
+
+    w "*cough* Y-yeah..."
+
+    show kim necklace shy happy
+
+    k "Oh calm down you two, I'm not gonna bite"
+
+    j "We know, but it's just awkward, s'all"
+
+    show kim necklace neutral
+
+    k "It's only awkward if you make it awkward... Anywho, how long have you liked Jamie, huh?"
+
+    show will sweat shy
+
+    show jamie baddie shy
+
+    w "Okay, so we're going straight to the point then, uh... S-since middle school?"
+
+    k "Ohhh, that's a quite long time ago"
+
+    k "And has Jamie told you about the details?"
+
+    w "Yeah... he told me everything"
+
+    k "So you know that we've basically agreed to be in an open relationship"
+
+    show will sweat n
+
+    w "Yep"
+
+    k "And what do you think?"
+
+    w "I'm happy for you guys, I guess?"
+
+    k "That's not the right reaction. Act more surprised like I told y-!"
+
+    show jamie baddie sad
+
+    j "Huh?"
+
+    show kim necklace shy happy
+
+    k "H-haha nothing~!"
+
+    k "As you know, we had a fight because Jamie messed up, well technically you both did"
+
+    k "We should've broken up, but come on... I can't leave this little cutie~!!"
+
+    show kim necklace glad
+
+    k "So we decided, he can mess around with other people as long as I get to do it too. As long as it's strictly sexual of course"
+
+    show jamie baddie flustered
+
+    j "*blush*"
+
+    show kim necklace pissed
+
+    w "So don't you get ideas, big guy. Jamie's still mine"
+
+    show will sweat aw
+
+    w "Oh come on, I won't yank him away from you"
+
+    k "Sure didn't look like it when you were exchanging spit a few weeks ago!"
+
+    j "D-don't talk about that!"
+
+    show kim necklace cgrin
+
+    k "Oh please, you guys are gonna do freakier stuff than that later"
+
+    j "Ughh... this is so awkward"
+
+    show kim necklace glad
+
+    k "Okay now that I've explained my situation, let's eat! Jamie, go order something!"
+
+    show jamie baddie sad
+
+    j "Why me?"
+
+    k "Because you look the cutest?"
+
+    j "Why does that matter?"
+
+    k "Ugh, come on. Just go and get us some kebabs, I'm hungry"
+
+    show kim necklace smile
+
+    j "Okay..."
+
+    hide jamie
+
+    "I reluctantly stood up and went to one of the food stalls..."
+
+
+
+    show will sweat n at right
+
+    show kim necklace insult at left
+
+    w "So... did I say it right?"
+
+    k "Remind me to never let you act again"
+
+    show will sweat aw at right
+
+    w "I did what I could!"
+
+    k "It's not that hard to pretend like an idiot, and somehow you managed to fumble that"
+
+    w "Well it worked didn't it?"
+
+    k "Surprisingly, yeah"
+
+    show will sweat  grin
+
+    w "You did manage to slip up back there though"
+
+    show kim necklace shy happy
+
+    k "Whatever, all's well, ends well. The plan is a success!"
+
+    w "Scary..."
+    $ renpy.end_replay()
+label kim_jamie_will_naked:
+
+    play music "malicious.mp3" volume 0.3
+
+    scene kimbed
+
+    "Kim's House..."
+
+    "I sit on the bed, stiff like a board... Nervous about Kim's plans for me"
+
+    show jamie alt cage sad
+
+    show will sweat smile at right
+
+    w "You look like you're about to break into pieces"
+
+    j "Of course I am, I'm nervous as hell. Aren't you?"
+
+    w "A little bit, yeah... Well a lot actually"
+
+    j "Then stop judging me!"
+
+    show kim necklace glad at left
+
+    k "Okay~! Now that we're here. Let's begin the JamiexWill test!"
+
+    show jamie alt cage shy
+
+    j "The hell kinda name is that?"
+
+    show kim necklace grin
+
+    k "Shush, I made that on the spot. Anyways, are ya'll ready?"
+
+    j "Hell no"
+
+    w "Nah"
+
+    show kim necklace smile
+
+    k "Then let's get started~!"
+
+    "Kim seems quite calm and excited about this all"
+
+    "Considering how much of a drastic change this is in our relationship"
+
+    "Even more drastic than what we've been doing these past months"
+
+    j "You're way too excited about this"
+
+    show kim necklace cgrin
+
+    k "Of course I am, we're trying something new. Isn't that what they say about the secret for long-lasting relationships? To always try something new?"
+
+    show jamie alt cage flustered
+
+    j "But this is quite... fast"
+
+    show kim necklace smile
+
+    k "We're exploring, that's what couples do"
+
+    j "I think I'm the one who's mostly gonna be exploring here"
+
+    show will sweat grin
+
+    w "I don't know man, I'm gonna dig in your butt so I'm the actual explorer here"
+
+    j "Y-you're not gonna be digging around my anything!"
+
+    show kim necklace cgrin
+
+    k "Ohoho, I don't know about that, it's too early to say no"
+
+    j "Nghhh...."
+
+    k "Come on, let's start~!!"
+
+    hide kim
+
+    hide will
+
+    hide jamie
+
+    "William takes his clothes off, my heart beats faster with every piece of clothing he removes"
+
+    "I can see his abs and his biceps... Sometimes I forget he's huge as hell"
+
+    scene jamie real bj 0
+
+    "He then removes his underwear, and his massive cock swings and slaps against his thigh"
+
+    j "*gulp*"
+
+    "I look at Kim, and her face doesn't budge at all"
+
+    "How can she remain calm after seeing a monster THAT huge?"
+
+    "It's like she's used to seeing all this stuff"
+
+    "But whatever, I look at his massive cock again and take a deep breath"
+
+    j "This is ridiculous"
+
+    k "It's not... Remember, we are just testing how compatible you both are... sexually of course"
+
+    j "S-so what do I do now?"
+
+    k "Well, you're gonna take that monster in your mouth of course!"
+
+    j "C-can you see the size of that thing? It's massive!"
+
+    j "We already practiced this, I'm sure you'll be fine~"
+
+    w "Wait, you guys practiced?"
+
+    k "Uh-huh! And I gotta say... he's a natural cock-muncher~"
+
+    j "I-I'm not!!"
+
+    k "Pfft, we'll see... Now come on, chop-chop!"
+
+    "My heart pounds like a restless drum"
+
+    "After all, I'm about to suck off my best friend"
+
+    "Someone I've known since I was a kid... I can't help but think to myself again..."
+
+    "Isn't this moving too fast?"
+
+    "But... I can't say no, this is what she wants after all"
+
+    "And besides, maybe she's right. Maybe this is good for us... So why not try it out?"
+
+    "It's not so bad... After all, I just have to take this massive throbbing black cock..."
+
+    "In my throat..."
+
+    "And not die"
+
+    k "Mff look at how huge his cock is, maybe you really won't be able to fit it in"
+
+    j "Y-you're just saying that now?"
+
+    k "If you don't do it, then I will"
+
+    j "W-what?"
+
+    k "I'll do it, I'll suck his cock"
+
+    j "A-aren't you scared of it? I mean look at it"
+
+    k "Hmmm.. I think I can take it on... so do you want me to do it instead?"
+
+    j "I'll do it!"
+
+    k "Fufufu~ Good girl~"
+
+    "Kim calling me a good girl triggers something in me"
+
+    k "Okay now slowly put your lips on his cock"
+
+    j "A-alright..."
+
+    scene jamie real bj 1
+
+    "I reluctantly push my face closer against his member until my lips touches it"
+
+    j "M-mgfhh"
+
+    "I can feel it... oh god! I can smell his manly musk"
+
+    "It's making my head a bit dizzy... it's intoxicating"
+
+    k "Go on... do it~"
+
+    scene jamie real bj 2
+
+    "I nod and slowly open my mouth"
+
+    j "Mfnghh~"
+
+    k "Good girl~ go on... take more of it"
+
+    j "Hngkkkk"
+
+    scene jamie real bj 3
+
+    "William slides more into my mouth. It's bigger than the dildo we practiced"
+
+    "Its warmth... its shape...and how it pulsates in my mouth. It can't be replicated by any dildo"
+
+    "Inch by inch, He slides more and more into me"
+
+    k "Deeper baby... go even deeper"
+
+    scene jamie real bj 4
+
+    "His cock is touching the back of my throat... it goes even deeper until I find myself struggling to breathe"
+
+    j "Ngghkkkhk! *cough*"
+
+    k "Fufu~ Keep it in you... Don't choke baby"
+
+    "F-fuck!! I can't....take much more!"
+
+    "My eyes tear up, as I feel my consciousness slowly fade"
+
+    k "Okay~ pull back now, really slowly"
+
+    scene jamie real bj 5
+
+    "Finally, Kim lets Will pull away"
+
+    "But before I could fully remove the remaining inches from my mouth. Kim stops him"
+
+    k "Nuh-uh.. You're not letting go of that monster"
+
+    k "A good girl should always have her master's cock in her mouth.. You're a good girl aren't you? Now...take it all again"
+
+    j "Hnghhh *sob*"
+
+    "I let out a cry and a whimper, but Kim won't budge"
+
+    k "That's it, now slowly give it to her"
+
+    scene jamie vacuum 1
+
+    play squelch "audio/fingering1.mp3" volume 8.0
+
+    j "Nghhkkk... ngkhkk~!"
+
+    k "Mmhmm, just like we practiced"
+
+    j "H-Hnghhhhgkk...*slurp*"
+
+    "I'm really sucking off Will~!"
+
+    k "You're taking that cock so good, you're a natural!"
+
+    "I stay stll... sitting like a good bitch as the head of his cock repeatedly hits the back of my throat"
+
+    "I've never felt so powerless"
+
+    k "Take it all in baby, take all that meat inside you"
+
+    j "*suck *slurp* Gurkk~"
+
+    "Sometimes, I try to tell them to stop and let me breathe, but Kim won't let me"
+
+    "She forces me to keep taking it in"
+
+
+    k "You're struggling to breathe? Good! A good girl's priority is to serve her master after all"
+
+    "M-master?"
+
+    k "What's with that look? Yes... he's your master now"
+
+    k "I mean look at him~ Feel him through your tongue"
+
+    k "That length and that girth... He's clearly far better than you"
+
+    "B-better?"
+
+    k "Fufu~ He's big and strong... And his cock is much longer and thicker than yours"
+
+    k "That massive cock that's choking you? That's power... Power over your tiny sissy body"
+
+    "Nghh... power"
+
+    k "Feel his superiority in your mouth... savor it"
+
+    scene jamie vacuum 2
+
+    play squelch "audio/fastf.mp3" volume 9.0
+
+
+    k "Such a good girl... Yes, take that all in. Make mommy proud~!"
+
+    j "Nghnmff~ Hmmfphh~!"
+
+    k "Yes~ Can you feel that? His cock must be throbbing like crazy right now"
+
+    "I nod to Kim"
+
+    k "That means he's about to cum... You hear me?"
+
+    k "That means he's about to flood your throat with his seed"
+
+    j "Nghhh!!"
+
+    k "Don't be scared, you're a good girl aren't you? You should be able to take it all"
+
+    k "You're a good girl... a really good girl"
+
+    "Yes... I'm.. a good girl"
+
+    k "A good little slut"
+
+    "A good... little slut"
+
+    k "Yes... you want it... you want his seed inside you"
+
+    "I can feel it, I can feel his cock throbbing. He's about to explode~!!"
+
+    scene jamie real bj 8
+
+    stop squelch
+
+    play coom "audio/spurt.mp3" volume 0.5
+
+    "William bursts inside me, his cum overloading my mouth"
+
+    "His thick virile seeps from my lips and from my nose"
+
+    k "Mnnfgff~ Good girl! You did great!"
+
+    j "Nghhkk..."
+
+    k "Drink it all up... come on, don't spill it out"
+
+    j "*gulp* *gulp*"
+
+    "I almost faint from the cum blocking my airways..."
+
+    scene jamie real bj 9
+
+    stop coom
+
+    k "Oh my, are you okay?"
+
+    w "Man he drained the shit out of me"
+
+    j "*cough* Y-yeah... I'm okay"
+
+    k "You did such a good job..."
+
+    j "T-thanks"
+
+    "Kim gives me a kiss in the cheek and caresses my hair"
+
+    k "Looking at you... I kinda wanna try it too"
+
+    j "Try what?"
+
+    k "You know... Giving Will a bj"
+
+    j "W-what?"
+
+    k "I'm curious... And it's so big, you can't blame me for wanting to try it"
+
+    k "A massive big black dick..."
+
+    j "Mnghhh"
+
+    k "Fufu~ you look so unsure... Don't worry, it's Will, he's a good guy isn't he?"
+
+    k "I'm sure he wouldn't hurt me... Besides, it's better than me trying stuff out with other guys"
+
+    j "N-nghh... You have a point"
+
+    k "But you're jealous aren't you? Is it because of his massive cock?"
+
+    j "Y-yeah..."
+
+    k "Awww, I don't care about size... And besides, I love you"
+
+    j "I-I love you too..."
+
+    k "Fufu~ I'm gonna go, okay?"
+
+    j "Nghh..."
+
+    k "Fufu~ you look so pathetic... I like seeing you whimper"
+
+    j "*sob* Hnghh..."
+
+    scene kim bj ignore 2
+
+    "Kim walks over to Will, as he sits on the bed"
+
+    "I can only see behind her... I don't even wanna see what she's about to do, but a part of me does"
+
+    k "Oh my god... it's so big! Now that I'm taking a good look at it... I don't know if I can take this"
+
+    k "...But I'm gonna try my best"
+
+    scene kim bj ignore 1
+
+    "She looks at me and gives me a smile"
+
+    k "Are you ready, baby? I'm gonna do it now"
+
+    j "Y-yes..."
+
+    "Reality just hit me... My NTR fantasies are finally coming through"
+
+    "I can feel the pain and jealousy in my heart... But underneath that pain is lust"
+
+    "I should feel angry but.... the heat between my legs"
+
+    j "F-fuck..."
+
+    scene kim bj ignore 2
+
+    k "My... it's so big. Don't choke me, okay?"
+
+    w "Of course"
+
+    scene kim bobbin 1
+
+    play squelch "audio/fingering1.mp3" volume 8.0
+
+    play moan "audio/blowjob2.mp3" volume 1.0
+
+    k "Mffggfg"
+
+    "Fuck, she's doing it! My girlfriend is sucking off another man..."
+
+    "Kim bobs her head up and down between his legs"
+
+    "I can hear her... slobbering all over his cock"
+
+    "H-how can she even do it? How can she take his cock with ease?"
+
+    "I was struggling to breathe... but she's doing it like nothing"
+
+    "Was she practicing? Or are they really that compatible with each other?"
+
+    w "Yeah that's it... Suck it all to the base"
+
+    "T-to the base? She's taking something THAT massive all the way to the base?"
+
+    "N-no...way"
+
+    j "Nghh~!"
+
+    "I whimper and cry helplessly... but she won't notice me"
+
+    "She keeps sucking his cock... oblivious of my existence"
+
+    "I-I can't stand it... Her sloppy gags make my imagination run wild"
+
+    "I'm not even touching my cock but I... I feel good"
+
+    "Why does sitting here helplessly make me feel good?"
+
+    w "Yeah...come on, that's it!"
+
+    scene kim bobbin 2
+
+    play squelch "audio/fastf.mp3" volume 8.0
+
+    play moan "audio/kim bj2.mp3" volume 1.0
+
+    "Kim bobs her head even faster..."
+
+    "I watch helplessly as she pleases him like an eager servant"
+
+    w "Fuck.. Take this nut!"
+
+    "Finally, William explodes in Kim's mouth. She gags as she slurps all of it..."
+
+    "It goes on for so long, it's like a never ending torrent"
+
+    "Meanwhile I pathetically leak on my cage"
+
+    j "O-oh...god!"
+
+    k "Mfghhgh~"
+
+    w "Yeah... now swallow all of it"
+
+    scene kim bj ignore 4
+
+    stop squelch
+    stop moan
+    play coom "audio/cum1.mp3" volume 0.5
+
+    play climax "audio/kim swallow 1.mp3" volume 0.5
+
+    k "Mgnghhh *gulp* Hahhh~! Ha...ha...ha~"
+
+    w "Good girl..."
+
+    stop coom
+
+    stop climax
+
+    scene kim bj ignore 3
+
+    j "Holy...fuck"
+
+    k "Hahaha....mmnfghh~ *lick*"
+
+    k "Hmm? Oh Jamie!"
+
+    scene kim bj ignore 5
+
+    "Kim looks back at me"
+
+    k "Sorry, I forgot about you..."
+
+    "Kim looks between my legs"
+
+    k "But my my... I think you were having fun on your own"
+
+    k "Did you cum without touching yourself? That's... kinda pathetic"
+
+    "Kim shocks me with her harshness... I should feel bad, but it's making me even more turned on"
+
+    k "You really are a sissy..."
+
+    scene kimbed
+
+    "Kim gets up"
+
+    show kim necklace asmile
+
+    k "Don't you think it's time for you to fully become one?"
+
+    j "W-what?"
+
+    k "Hey Will, you can still go right?"
+
+    w "Yeah, I'm still good"
+
+    show kim necklace ashy
+
+    k "Hear that? He's not even tired yet. Meanwhile you can barely walk after cumming once"
+
+    j "!"
+
+    k "You're a sissy... So it's suiting for him to fuck you, right?"
+
+    j "I-I don't know"
+
+    k "It'll eventually happen anyway, so why not do it now?"
+
+    j "B-but... Can I practice first?"
+
+    show kim necklace asmile
+
+    k "We've had plenty of practice. You took my cock so good back then~"
+
+    k "Now it's time for you to try the REAL thing"
+
+    j "But..."
+
+    k "You're really gonna say no? After all you did to me?"
+
+    j "I-I..."
+
+    k "Even after you promised me that you would do anything?"
+
+    j "*sob* Y-you're right... I-I'll do it"
+
+    k "Good~ Will... come here"
+
+    show kim necklace ashy
+
+    show william naked fsmile at left
+
+    "Will approaches"
+
+    k "You like him, right?"
+
+    w "Y-yeah..."
+
+    k "Now you have the chance to fuck him... You must've wanted to do this after such a long time, didn't you?"
+
+    w "...Yeah"
+
+    "I look at Will and see the hunger in his eyes"
+
+    k "His cock is throbbing... Can you see it Jamie?"
+
+    k "He wants you really bad... Your best friend... Do you really wanna deny him?"
+
+    j "Nghh...j-just go slow"
+
+    k "Splendid~!! Such a good girl... Now come on, don't keep him waiting~"
+
+    scene jamie first take 1
+
+    "I lay down on top of Kim...As Will's cock pokes and prods my balls"
+
+    k "Sheesh... look at that size difference. Are you scared, baby?"
+
+    j "A-a bit yeah... A lot actually"
+
+    k "Calm down... remember how we practiced, alright?"
+
+    k "Just relax your hole and it'll be easier to take it all in"
+
+    j "Fuck...."
+
+    "This is going too fast...I need to stop this whole thing but I can't"
+
+    "It's the real thing... My best friend is about to fuck me"
+
+    k "Come on baby, open wide.... Will, go ahead~"
+
+    w "Right..."
+
+    scene jamie first take 2
+
+    "Will slowly puts it in. My whole body almost jumps and tenses up"
+
+    j "H-holy fuck"
+
+    k "Shhh shhhhh calm down, just take him in"
+
+    "I try to relax as William pushes even more. His cock head getting past the tight ring of my ass"
+
+    j "Oh my god, he's in... h-he's inside me"
+
+    j "I-it won't fit... he's too big!"
+
+    k "No it'll fit~ Just deep breaths and calm down your body. Relax your ass"
+
+    j "I-it's going...i-in~"
+
+    scene jamie first take 3
+
+    "He pushes even further... I can feel his girth inside me"
+
+    j "Oh fuck~!!!"
+
+    k "did that hit a sensitive spot?"
+
+    j "Y-yes~!!"
+
+    k "Fufu, just let it happen, it'll feel really good~"
+
+    j "O-okay...hah...hah.."
+
+    scene jamie first take 3
+
+    "I clench my teeth as he reaches my limit"
+
+    w "Fuck, that's tight"
+
+    k "Ohhh, you took all that? My my~"
+
+    k "You were really built to take dick~"
+
+    j "H-hah..hahah~!!"
+
+    k "Fufu~ Now Will is gonna move, okay? So remember to relax"
+
+    k "Come on Will... Fuck Jamie like a good slut"
+
+    w "Hell yeah"
+
+    j "Oghhh OHH~!!"
+
+    scene jamie first will 1
+
+    play squelch "audio/fingering1.mp3" volume 8.0
+
+    "Will moves in and out, sliding himself against me... Poking and prodding my sensitive spots repeatedly"
+
+    "Every time he thrusts, it sends a lightning jolt up my spine. And my body reacts in ways I can't control"
+
+    j "I-it's too much~!!"
+
+    k "You're doing great baby~"
+
+    w "Fuck it's tight!"
+
+    "I look down on my stomach and see it bulge"
+
+    k "He's really deep inside you, how does it feel?"
+
+    k "Does it hurt?"
+
+    j "Y-yes~!!!"
+
+    k "But in that pain... it really feels good, doesn't it?"
+
+    k "His cock spreading your insides like that? It must hurt sooooo good~"
+
+    j "Nghh~!! hahh...h-hah~!! YES~!!"
+
+    k "You're such a good slut for admitting that~"
+
+    k "That cock? That's what a real man is... Look down... You're nothing compared to him"
+
+    k "You're a sissy...sissyyyy~~ sissyyy~"
+
+    j "K-Kim, I'm gonna-"
+
+    k "Are you gonna cum?"
+
+    j "H-hah...hah...Y-yes~!!"
+
+    k "But if you do, that means you'll cum while being fucked in the ass. Are you ready to accept that?"
+
+    j "Hnhghh...gnhhhnn~! Yes~!!"
+
+    k "Then go ahead... and cum!!"
+
+    j "Ohhhh~!!!"
+
+    scene jamie first take 8
+
+    stop squelch
+
+    play coom "audio/spurt.mp3" volume 0.5
+
+    "William floods my stomach"
+
+    j "Oghoohghh~!!"
+
+    "It's so...w-warm...oh my god!! He just came inside of me~!!"
+
+    "His semen leaks from my ass down to the sheets"
+
+    scene jamie first take 9
+
+    j "G-gah...hah...ghahh....oh...f-fuck~"
+
+    stop coom
+
+    "I did it... I had sex... as a sissy.."
+
+    "I look up at Kim and see the smile on her face"
+
+    "Is she proud of me? I hope so..."
+
+    "I look down and see William looking at me..."
+
+    "That's the last thing I see before I pass out from the euphoria..."
+
+    scene black
+
+    "............"
+
+    play squelch "audio/fingering1.mp3" volume 8.0
+
+    play moan "audio/kim loud moan.mp3" volume 1.0
+
+    "*Plap* *plap *plap*"
+
+    k "Ahnn~! Y-yes~!!! Fuck me~!!"
+
+    stop squelch
+
+    stop moan
+
+    $ renpy.end_replay()
+
+    jump casual_seggsytime
+
+label casual_seggsytime:
+
+    play music "audio/happy jazz 3.mp3" volume 0.3
+
+    scene kitchen
+
+    "A day later...."
+
+    "..................."
+
+    show diane camp o
+
+    show will sweat n at right
+
+
+    "The plates clink as we eat our eggs and bacon"
+
+    d "So where were you both last night?"
+
+    show diane camp neutral
+
+    j "Me? Uhhmmm.. I was at Kim's"
+
+    show will sweat shy
+
+    w "I was at K- I mean at my friend's place"
+
+    d "That's unfortunate, I was gonna ask you for a thing I needed help with"
+
+    w "H-haha... We got hammered so I couldn't come"
+
+    d "Hmmm, next time then"
+
+    "Silence fills the table as we eat"
+
+    show diane camp worried
+
+    d "Why are you both so tense? Are the eggs bad or something? Wait... was it the bacon?"
+
+    j "N-no it's fine! I just feel sleepy, haha... Kim and I were playing games all night"
+
+    d "*gulp* It's good you finally got out of your room, I was getting tired of waiting for you to eat your food"
+
+    d "It's not fun to wash a dry plate early in the morning"
+
+    j "Sorry..."
+
+
+    show characterroom morning
+
+    "After that, I go to my room while mom goes to work"
+
+    "Noon"
+
+    j "Ughh... dammit I lost again!! ...I'm hungry"
+
+    "I open my door to get lunch, only to see Will walk by as I open the door"
+
+    j "O-oh fuck"
+
+    w "Hey wait!"
+
+    "Before I could close my door, Will blocks it with his foot"
+
+    show will sweat aw
+
+    w "Ow"
+
+    j "S-sorry... Anyways uh, what do you want?"
+
+    w "I don't know, I just wanted to talk"
+
+    j "About what?"
+
+    show will sweat smile
+
+    w "Last night"
+
+    j "What if... I really don't want to?"
+
+    w "Haha, why?"
+
+    j "B-because we had... sex?"
+
+    show will sweat grin
+
+    w "Pfft, it's just casual man, come on!"
+
+    j "For you maybe! But... you know we're friends and..."
+
+    w "Bro I've literally had sex with my female friends. And we were just that, friends"
+
+    j "You know I don't know a thing about that stuff!"
+
+    w "Well I hope last night was a good opportunity to learn"
+
+    j "Nghhh..."
+
+    w "Anyways... wanna do it now?"
+
+    j "What?"
+
+    w "You know what I mean"
+
+    j "B-but"
+
+    w "your mom's not here so... why not?"
+
+    j "B-because it's sex!?"
+
+    w "Pshhhh come on bro, like I said. It's casual"
+
+    j "Ughh...f-fine"
+
+    play music "audio/sensual.mp3" volume 0.3
+
+    scene jamie casual 1
+
+    j "Nghhh, s-slow down!"
+
+    "After helping me take my clothes off, William lays me down on my stomach"
+
+    w "No way... I can't wait!"
+
+    "Will whispers straight to my ear"
+
+    j "N-no, wait~"
+
+    w "I'm gonna destroy the fucking bed, you hear me?"
+
+    j "W-wait..."
+
+    scene jamie casual 2
+
+    "William inserts his cock inside me, slowly..."
+
+    j "Oh g-god...Oh fuck!"
+
+    w "Careful now, the neighbors might hear, you know?"
+
+    j "And w-whose fault is that, huh?"
+
+    w "It's fine, they'll just think you're just watching a porno"
+
+    j "Y-you're so fucking stupid~!!!"
+
+    scene jamie bed sex 1
+
+    play squelch "audio/fingering1.mp3" volume 8.0
+
+    play bed "audio/bed sound.mp3" volume 0.7
+
+    "William unexpectedly starts thrusting inside me"
+
+    j "oh my god, oh my GOD~!!"
+
+    "I can't believe it, I'm getting fucked in my own bed!"
+
+    j "oh fuck! fuck! fuck! fuck! S-slow... Slow it down~!!!"
+
+    w "Hell nah, I've been wanting to do this for a long ass time"
+
+    j "Oh my fucking...HNGHH~!!!"
+
+    "William buries his cock deeper inside my stomach"
+
+    "I can't do anything but grip my sheets and bite my pillow"
+
+    w "Yeah bite that shit"
+
+    j "Oooooh my god~!"
+
+    w "You're fucking taking this dick like a champ!"
+
+    j "Y-you idiot, that ain't a compliment~!"
+
+    w "Haha, come on... scream on that pillow"
+
+    j "N-nooo~!! I-I'm... nghhh~!!"
+
+    "The room fills with the scent of our sweat as he continues hammering into me"
+
+    w "God, this sexy ass back. You make it hard not to fuck you senseless!!"
+
+    j "No no no, wait!"
+
+    scene jamie bed sex 2
+
+    play squelch "audio/fastf.mp3" volume 9.0
+
+
+    "William fucks me even faster. My knuckles turn white as i grip my sheets even harder"
+
+    j "P-please... s-slow down, or I'm gonna...b-break~!"
+
+    "My ass feels like it's burning. But him hitting my sensitive spots like a jackhammer feels too fucking good~!!"
+
+    w "Fuck... this shit is tighter than K- I mean Alex! I'm gonna bust a nut!"
+
+    j "N-no!!... M-my bed... you're gonna stain it!"
+
+    w "Who cares? Ms. Diane's the one who'll do the laundry anyway"
+
+    j "You...nghhh~!!!"
+
+    "He gets even more riled up as I feel his cock pulsing intensely"
+
+    j "I-I'm gonna... I'm gonna"
+
+    w "Fuck!!  Take this nut!!!"
+
+    j "Ohhhhhhh~!!!"
+
+    scene jamie casual 4
+
+    stop squelch
+
+    stop bed
+
+    play coom "audio/spurt.mp3" volume 0.5
+
+    "I almost lose consciousness as I feel my stomach fill up"
+
+    j "Hgnnnghhh I-I feel...so f-full~"
+
+    w "Damn... I ain't nut like that before!"
+
+    j "Hgnhhh....hgnngh... j-jesus"
+
+    stop coom
+
+    "The bed that I lay down all day, is now stained with sweat, saliva, and cum... great"
+
+    scene black
+
+    "A day later"
+    scene jamie shower fuck 1
+    scene jamie will bath 1
+
+    play squelch "audio/fastf.mp3" volume 9.0
+
+    play ambience "audio/shower.mp3" volume 1.0
+
+    "Will pushes me against the shower as he prods my insides"
+
+    j "Oh fuck...o-oh fuck~"
+
+    w "Goddamn! I love fucking in the shower"
+
+    j "Y-yes... hah~"
+
+    d "Jamie?"
+
+    "Mom suddenly calls to from outside"
+
+    j "M-mom!"
+
+    d "Jamie, why are your sheets in the laundry? i just put them on recently"
+
+    j "U-uhmm..."
+
+    "I can't tell her about that!"
+
+    d "Hey Jamie... Jamie!"
+
+    j "Y-yes!"
+
+    d "D-did you accidentally mess with it, like you know...?"
+
+    j "Y-yes?"
+
+    d "I knew it... Fine, I'm gonna wash em. But this better not happen next time! Use a tissue for crying out loud"
+
+    j "Y-yeah..."
+
+    "Diane walks away"
+
+    w "Good job for keeping your composure"
+
+    j "Ugh, that was s-so embarrassing"
+
+    w "It was cute hearing you try to hide your moans"
+
+    j "Slow down!!"
+
+    w "Hell nah, now that I can fuck your tight ass body anytime I want?"
+
+    j "Y-you're such a horny idiot"
+
+    w "It's hard not to be, especially when I see this tight fucking ass!"
+
+    j "NGHH~!!! B-be careful, or we'll slip~"
+
+    stop squelch
+
+    stop ambience
+
+    scene park 3
+
+    "At the park"
+
+    "Diane pulls out the iced coffee she made this morning, thankfully it's still cold"
+
+    "In the distance, Jamie and William throw a frisbee back and forth at each other"
+
+    d "At least they're having fun"
+
+    "After Jamie catches the frisbee. He throws it back at Will, only to whiff and throw it in Diane's direction instead, almost hitting her"
+
+    d "Hey, be careful!"
+
+    j "S-sorry!"
+
+    "William runs over to Diane, huffing and puffing"
+
+    show diane camp o
+
+    show william grin at right
+
+    d "I'm surprised you didn't bring your kite"
+
+    w "Ah fuck! I should've thought of that. That would've been fun"
+
+    show diane camp shy
+
+    d "Well... I know of a way we can have fun"
+
+    w "Really?"
+
+    d "We could you know... Slip behind the bushes and..."
+
+    show william smile
+
+    w "A-ahh right... I kinda wanna throw frisbees with Jamie more, so..."
+
+    d "*sigh*  Fine... You boys go have fun"
+
+    w "Hahaha be right back!"
+
+    hide william
+
+    "William runs over to Jamie again"
+
+    d "Hmmm..."
+
+    scene park 3
+
+    "A few minutes later"
+
+    "Diane takes in the morning air. The park isn't as relaxing as the island vacation, but any break from work is good in her book"
+
+    "Suddenly her relaxation is broken by the William suddenly interfering her view of the summer sky"
+
+    show diane camp smile
+
+    show william grin at right
+
+    w "Easy white chocolate, I wouldn't want you to melt"
+
+    j "H-hey mom"
+
+    d "What is it this time, did you hit someone with a frisbee?"
+
+    w "Well, we almost did hit a dog... But besides that, we're gonna go get some hotdogs"
+
+    d "There's food in the bag"
+
+    w "But it's hotdogs"
+
+    d "*sigh* Fine... I'm not paying for it anyway"
+
+    w "Hell yeah, come on"
+
+    j "Y-yeah"
+
+    scene jamie forest seggs 1
+
+    play squelch "audio/fingering1.mp3" volume 9.0
+
+    j "H-hannn~!! s-stop pushing me! T-this tree is really rough~!"
+
+    w "Hgnhhh!! Hgnnhh!!"
+
+    j "Y-you idiot, listen t-to meeee~!"
+
+    w "Dammit! My cock was throbbing so fucking hard. This is your fault for looking so hot and sweaty"
+
+    j "H-how is that my fault? Idiot~!"
+
+    w "God, I love the way you smell"
+
+    j "Nhhghh~!! don't say that"
+
+    "William keeps fucking me without a care in the world. As if we aren't in public"
+
+    j "O-oh fucking christ, slow down! W-what if someone hears us?"
+
+    w "That's because you have such a bouncy ass"
+
+    j "T-the shit that comes out of your mouth, I-I swear..."
+
+    w "Don't worry... No one's gonna come"
+
+    j "S-stop bullshitting!"
+
+    w "And what if someone does notice, huh? Aren't you excited?"
+
+    j "Nghhh~ Nghhh"
+
+    w "Oh your ass just got tighter, hehe you pervert!"
+
+    j "F-fuck off~"
+
+    scene jamie forest seggs 2
+
+    "*step* *rustle*"
+
+    j "O-oh fuck, who is that?"
+
+    w "No idea, just ignore it"
+
+    d "Where the hell did those boys go?"
+
+    j "Holy crap it's mom!"
+
+    d "Weren't they gonna buy drinks? They're taking awhile"
+
+    j "W-Will... Stop or she'll n-notice!!"
+
+    w "You know I can't do that!"
+
+    j "Ugh, you're such an idiot!"
+
+    d "Hmmm, is someone there?"
+
+    "I try to stifle my moans"
+
+    d "I guess not?"
+
+    "I hear mom audibly walk away"
+
+    scene jamie forest seggs 2
+
+    j "Oh thank g-god~!"
+
+    w "Hahaha now you can scream all you want!"
+
+    j "S-shut up!"
+
+    stop squelch
+
+
+    scene house
+
+    "Diane...."
+
+    "It's been a few weeks since I've had sex"
+
+    "Now I'm getting irritated... This is bullshit"
+
+    "Why does he keep spending time with that boy, is he more fun than having sex with me?"
+
+    "Ugh... this is stupid, I shouldn't be jealous!"
+
+    "They're just friends... that's all"
+
+    "Soon enough, he'll get horny and come crawling back to me"
+
+    "Heh, might even tease him... Deny him pussy "
+
+    "Now where were those folders again?"
+
+    play bed "audio/muffle bed.mp3" volume 0.7
+
+    "Diane twists the doors when she hears the sound of... creaking?"
+
+    "She's confused at first, but she instantly recognizes the familiar sound of sex"
+
+    scene livingroom day
+
+    "I-Is Jamie watching porn or something?"
+
+    "That boy, I swear..."
+
+    scene hallway
+
+    "She walks upstairs to tell him to keep it down. The neighbors might start complaining"
+
+    "She gets closer and closer to his room... The sounds get louder and louder"
+
+    "And she twists the doorknob, only to see William on top of... Jamie?"
+
+    stop bed
+
+    jump goodbye
+
+label yelena_summer:
+
+    play music "audio/persona.ogg" volume 0.3
+
+    scene characterroom morning
+
+    "It's summer break, so I have lots of free time"
+
+    "But Yelena called me, and told me I could still work in the library"
+
+    "It may be summer, but there's still some work to do I guess"
+
+    scene library corner
+
+    "Library"
+
+    "Yelena and I spend hours reorganizing and removing outdated books from the shelves"
+
+    j "\"Calculus for complete idiots\" who reads this stuff?"
+
+    show yelena neutral
+
+    y "Hmmm, I would assume idiots?"
+
+    j "But if you were an idiot, wouldn't reading this be telling on yourself?"
+
+    show yelena smile
+
+    y "Yes, but does it not sound funny as well?"
+
+    j "It does... But you did spend part of the funding for this"
+
+    y "You have worked here for a year, and you still have not realized that people will just read and borrow strange books?"
+
+    j "Well yeah, now that you mention it..."
+
+    j "I did see some guy borrow a book about Demonology"
+
+    show yelena neutral
+
+    y "The \"Ars Goetia\"? I remember ordering that one, really interesting read"
+
+    j "You read it!?"
+
+    y "Yes, I actually know how to summon Asmodeus now"
+
+    j "Please don't start summoning demons in the library"
+
+    hide yelena
+
+    "We continue organizing the bookshelves..."
+
+    y "Fwoo.... it is so hot... Maybe we should turn on the AC?"
+
+    "I look at Yelena.."
+
+    scene yelena hairtie 1
+
+    "She puts her hair up to tie it in a pony tail"
+
+    "She's right... The summer heat is making the library even hotter than usual"
+
+    "Her sweat travels down from her arm, down to her shoulders..."
+
+    "I've been thinking about this in the back of my mind in a long time but..."
+
+    "Her top is really loose..."
+
+    scene yelena hairtie 2
+
+    y "Hmm?"
+
+    j "N-nothing..."
+
+    y "Hmmmm... You are terrible at acting, my husband"
+
+    j "I-I'm not acting!"
+
+    y "Really? Then why are you red as a tomato?"
+
+    j "T-that's because you're putting me on the spot!"
+
+    y "Fufufu~"
+
+
+
+    scene library morning
+
+    "After reorganizing the shelves, Yelena asked me to deal with the online stuff"
+
+    "I'm not even that good with tech, but she was worse than me so I had to be the one to do it"
+
+    "After updating some of the resource guides and the software, I also had to fix some broken stuff like the links not working properly"
+
+    show yelena pony n
+
+    j "*sigh* What do people even download on here?"
+
+    y "I saw someone download porn here once"
+
+    "Yelena arrives while carrying two glasses of juice and some cables in her arm"
+
+    j "Ewww, and you didn't stop them?"
+
+    y "No, I was curious about their tastes"
+
+    j "And?"
+
+    show yelena pony smile
+
+    y "Aren't you a curious one?"
+
+    j "W-well now that you're talking about it, then yeah!"
+
+    y "Anime girl armpits"
+
+    j "Eh, Really?"
+
+    y "Mhmm, I did not know people were into that stuff, but I kind of get it"
+
+    y "After all, someone's armpit is not something you see every day. A part of you might think of it as...something adjacent to genitalia"
+
+    y "Also you have to factor the smell... Body odor can be a part of attraction as well"
+
+    j "I don't know... I'm still not convinced"
+
+    y "What's your unconventional fetish, hmm?  Oh my! Maybe you're also into armpits? You were ogling me earlier after all..."
+
+    j "Hell no!"
+
+    y "I don't mind if you take a look"
+
+    j "Please stop..."
+
+    y "Hmmmm, maybe you're more into feet?"
+
+    j "That's dirty"
+
+    y "Nape"
+
+    j "No..."
+
+    y "Collarbone?"
+
+    j "Depends"
+
+    y "Back?"
+
+    j "I guess?"
+
+    y "Waist"
+
+    j "They're fine"
+
+    y "Boobs"
+
+    j "Thats conventional"
+
+    y "Ass?"
+
+    j "Conventional again"
+
+    y "Hmmmm... Maybe you're not into anything?"
+
+    j "...If I was, I wouldn't tell you anyway"
+
+    y "Hmmm... maybe you're into the whole package?"
+
+    j "Huh?"
+
+    y "Close your eyes..."
+
+    j "Ehhh, do I have to?"
+
+    y "Close them, my dear"
+
+    j "Fine..."
+
+    scene black
+
+    "I close my eyes"
+
+    y "Now imagine all of the things I mentioned... And picture me"
+
+    y "My back... My feet... my nap...my collarbone..."
+
+    y "My waist...My breasts..."
+
+    j "U-uhmm..."
+
+    y "You're blushing"
+
+    j "Ahh!!"
+
+    scene library morning
+
+    show yelena pony smile
+
+    y "So you were into all of them"
+
+    j "N-no, it's just... You made me imagine you naked!"
+
+    show yelena pony flustered
+
+    y "Who said I was naked? O-oh my.... H-how scandalous!"
+
+    j "Y-you.... Y-you're messing with me again!"
+
+    show yelena pony happy
+
+    y "Alright I will stop... But here I brought some grape juice"
+
+    j "Thanks... I was getting thirsty"
+
+    y "I made those with extra love"
+
+    j "I'm scared to ask what you put in this"
+
+    y "Armpit sweat"
+
+    j "AHHH!! Stop bringing that up!"
+
+    y "Fufufu~"
+
+    play music "audio/panama.mp3" volume 0.3
+
+    scene pizza seat
+
+    "After finishing some work in the library, Yelena and I decide to go out for lunch"
+
+    show yelena pony n
+
+    j "I know you don't eat a lot, but isn't that salad smaller than usual?"
+
+    y "I ate so much during the trip that I gained a bit of weight"
+
+    j "Really? I didn't notice"
+
+    y "Yes, but I prefer to keep a slim figure. A few changes on my measurements might change how I look with the clothes they give me"
+
+    y "And I don't wanna risk snowballing into gaining more weight..."
+
+    j "Ehhh..."
+
+    y "That's why my modelling agency values me... It's because of my consistency"
+
+    j "Yeesh, you models are scary..."
+
+    show yelena pony smile
+
+    y "Do you want to see me gain more weight?"
+
+    j "I don't know... I just don't wanna see you get sick and all"
+
+    y "Fufu~ I assure you that I am operating within safety limits... So don't worry, okay?"
+
+    j "I guess..."
+
+    y "Awww, are you worried about me?"
+
+    j "O-of course, I am! Jeez.... Anyways, what's the next thing again, buying movies?"
+
+    show yelena pony n
+
+    y "Yes, The head asked us to change some of the contents in the movie catalogue"
+
+    j "Nobody even watches those, everybody just uses online streaming nowadays"
+
+    y "True, but it's nice to have the option, no?"
+
+    j "I guess, but what about music? We have to play music in the library now?"
+
+    y "The boss insisted on it"
+
+    j "I don't really get it"
+
+    y "Well actually, there's some studies that say music can help improve focus and mood when it comes to studying"
+
+    j "Wow, you sound a lot like a nerd today"
+
+    y "Fufu~  I think all I need is a pair of glasses and a buck tooth"
+
+    j "Haha! That would be funny"
+
+    y "Come on, let me borrow your glasses"
+
+    j "O-oh alright"
+
+    "I take off my glasses and give them to Yelena"
+
+    scene yelena nerd 1
+
+    y "So how do I look? Am I a nerd now?"
+
+    j "Quick, tell me something nerdy"
+
+    y "The full name of LA is \"El Pueblo de Nuestra Señora la Reina de los Ángeles del Río de Porciúncula\""
+
+    j "I actually knew that... Neat"
+
+    scene yelena nerd 2
+
+    y "Do glasses turn you on?"
+
+    j "W-where'd that come from?"
+
+    y "Answer the question"
+
+    j "I mean... I think they look good on you?"
+
+    y "Maybe I should keep these then"
+
+    j "I don't think that would be a good idea, I won't be able to walk anywhere"
+
+    y "Don't worry, I can drag you with a rope"
+
+    j "Y-you aren't at least gonna hold my hand or something?"
+
+    y "Do you want us to hold hands?"
+
+    j "*blush* Y-you!!"
+
+    y "Fell right into my trap, heh~"
+
+    j "*sigh*..."
+
+    "She does look great in them..."
+
+    scene records
+
+    "Yelena and I go to a record store"
+
+    show yelena pony n
+
+    j "Why can't we just use our phones to play songs again?"
+
+    y "Because it would be annoying if you had to use your phone for something else"
+
+    y "And wouldn't it be nice to have something to leave for the future workers?"
+
+    j "I guess you're right... Okay let's see what you chose"
+
+    "I look over the CD's Yelena picked"
+
+    j "\"Mista Don't Play: Everythangs Workin'\" A Project Pat album, really?"
+
+    show yelena pony talk
+
+    y "We both agreed it was good when we listened to it, remember?"
+
+    j "Yeah, but I don't think I'd be able to study if I was bobbing my head"
+
+    show yelena pony n
+
+    y "Good point"
+
+    j "Okay so...\"The Party Album!\" by Vengaboys?"
+
+    j "......"
+
+    show yelena pony flustered
+
+    y "Why are you looking at me like that? You're making me blush"
+
+
+    j "*sigh* I don't need to tell you why a Eurodance album isn't appropriate in a library, do I?"
+
+    show yelena pony happy
+
+    y "I don't know about you, but I think it's the most appropriate in a library"
+
+    j "*sigh* Okay next...\"Romance\" by Luis Miguel...really?"
+
+    show yelena pony n
+
+    y "....What? It's a really good album"
+
+    j "I know but, The library is just gonna turn into a fine dining restaurant"
+
+    j "Next thing we know, we'll be dealing with couples going there for a romantic lunch"
+
+    show yelena pony smile
+
+    y "That does not sound bad to me, that mean we can have a romantic lunch ourselves"
+
+    j "Yeah well, good luck cleaning after them"
+
+    y "Fufu~ good point"
+
+    j "Okay, why don't we just... get something like Beethoven or something, I'm sure that'll work, right?"
+
+    y "*pout* I guess..."
+
+    j "Ugh, we can get all of them... as long as they're not for the library"
+
+    show yelena pony happy
+
+    y "That sounds good to me~!"
+
+    j "Jeez..."
+
+    scene blockbuster
+
+    "After the record store, we also copped a couple of DVD's from a nearby movie place"
+
+    show yelena pony smile
+
+    j "\Tom and Jerry Film collection\" Are you sure this is alright?"
+
+    y "What? They're good movies, especially the racing one"
+
+    j "Eh, I prefer the one where they go to Mars"
+
+    y "Oh!"
+
+    "Yelena's phone rings"
+
+    y "Excuse me for a second"
+
+    j "Sure"
+
+    hide yelena
+
+    "Yelena takes the call"
+
+    y "Mmhmm... Yes.... I understand...."
+
+    "Yelena hangs up"
+
+    stop music
+
+    show yelena pony sad
+
+    y "...."
+
+    j "Is everything good?"
+
+    y "I... I have to leave immediately?"
+
+    j "Why... Is something wrong?"
+
+    y "No it's just... Something important came up..."
+
+    j "Is it serious?"
+
+    y "Fufu~ Don't worry... It's not about me, It's just..."
+
+    y "I have to go, I'll explain to you later"
+
+    j "O-okay, take care"
+
+    y "You too..."
+
+    hide yelena
+
+    "Yelena walks away"
+
+    "I wonder what that was about?"
+
+
+
+    scene characterroom night
+
+    "A few days later"
+
+    "I've been doing nothing but playing games these past few days..."
+
+    "I wonder what Yelena's been doing? Didn't we need more stuff to do at the library?"
+
+    "Hmmm... I should probably call her"
+
+    "I call Yelena... The phone rings for a while until I finally get an answer"
+
+    y "H-hello?"
+
+    j "Hey! Uhh... I was wondering if you're okay"
+
+    y "Mnnghh..."
+
+    j "You suddenly left last time, so I was kinda worried something might've happened"
+
+    y "Ah... No I am fine, thank you for asking"
+
+    y "But... I just needed to take some time to think... To clear my head"
+
+    j "Okay...  I'm glad to hear you're doing fine. How about the library?"
+
+    y "I've told the boss that I need some time off, they're fine with it"
+
+    j "I can go there and handle it myself then"
+
+    y "A-are you sure? It's fine if we saved all the work for later"
+
+    j "Nah it's fineeee... Think of this as a... thank you for taking me on that vacation"
+
+    y  "Fufu~ Okay... Thank you Jamie, you're the best husband ever"
+
+    j "Don't mention it... No seriously, don't mention it around Kim"
+
+    y "Nghh...right, Kim.... Anyhow I have to go, it's nice to hear you voice, little one"
+
+    j "It's nice to hear from you too, bye!"
+
+    y "Bye..."
+
+    "I hung the phone up..."
+
+    "She sounds oddly sad... I wonder what troubles her?"
+    $ renpy.end_replay()
+    jump yana_pester
+
+label yana_pester:
+
+    play music "audio/happy jazz 3.mp3" volume 0.3
+
+    scene library morning
+
+    "Library"
+
+    j "Hmmm... I can't find that stupid book..."
+
+    b "Yeesh, how do people even study here? It's so dusty"
+
+    "A familiar voice comes from behind"
+
+    show yana pearl annoyed
+
+    show bodyguard 1 at left
+
+    show mikhail at right
+
+    yn "Hey loser, shouldn't you be accommodating your patrons or something?"
+
+    "I turn around and see Yana, wearing fancy clothes and accompanied by two bodyguards behind her"
+
+    j "Yana? What are you doing here?"
+
+    show yana pearl angry
+
+    yn "Because I can go anywhere I want? Duhh"
+
+    yn "Also, you should be more polite! Offer me something to drink, isn't that your job?"
+
+    j "I mean, you can buy some juice from the vending machines right outside"
+
+    show yana pearl annoyed
+
+    yn "Ugh, you're so stupid and ungentlemanlike... I wonder what my sister found in you?"
+
+    yn "Вы оба, выйдите отсюда"
+
+    b "Understood"
+
+    hide bodyguard 1
+
+    hide mikhail
+
+    "The bodyguard leaves after Yana speaks in Russian"
+
+    show yana pearl n
+
+    yn "So now that we're alone, how've you been?"
+
+    j "After the trip? I've just been doing nothing but working and playing video games, I guess"
+
+    show yana pearl annoyed
+
+    yn "Eugh, sounds dull..."
+
+    j "Alright, what really brings you here"
+
+    show yana pearl o
+
+    yn "I just wanted to check on my younger sister, that's all"
+
+    yn "And you know... I wanted to see where she goes to school, where she works at..."
+
+    j "So you're being a doting sister then?"
+
+    show yana pearl angry
+
+    yn "N-nuh uh! I was just curious and all"
+
+    j "Well you can check out the books here I guess... We just reorganized everything like 2 days ago"
+
+    show yana pearl o
+
+    yn "Ohhh, what's this... Movie catalog?"
+
+    yn "Let's see... \"Tom and Jerry: Complete movie collection\" What the hell is with your catalog?"
+
+    j "Don't ask me, ask your sister"
+
+    show yana pearl smile
+
+    yn "Hmmm... I do recall her back then watching these on repeat"
+
+    yn "Haha... so stupid"
+
+    show yana pearl o
+
+    yn "Ehem, anyways... Stop standing there and show me around"
+
+    j "The campus?"
+
+    yn "Where else? duh"
+
+    j "It's not that interesting, and there's not a lot of people here. It's summer after all"
+
+    show yana pearl annoyed
+
+    yn "Oh just stop making excuses and show me around! I wanna see the classrooms and stuff"
+
+    j "*sigh* Fine... You better put that back neatly"
+
+    yn "Pshh.. Whatever"
+
+
+
+    scene schoolhallway1 morning
+
+    "Yana and I take a walk around the campus. She stops and examines all the classrooms"
+
+    show yana pearl n
+
+    j "So did you take a good look at all of 'em?"
+
+    show yana pearl annoyed
+
+    yn "Mhmm, After examining your school. I've come to the conclusion that it's... boring!!"
+
+    j "Right..."
+
+    yn "Jeez, Lenka keeps yapping about her life here. About how it's all fun and all that"
+
+    j "Lenka?"
+
+    yn "Yelena"
+
+    j "Oh, right"
+
+    show yana pearl brat
+
+    yn "But man, this place is boringgggggg"
+
+    j "Why are you whining? you only checked the campus"
+
+    j "Also I told you before, it's summer so there's no people here"
+
+    show yana pearl annoyed
+
+    yn "Boohooo, they should install like a coliseum, have the dorks in class duke it out for their grades"
+
+    j "Sounds stupid"
+
+    show yana pearl angry
+
+    yn "You're stupid!"
+
+    show yana pearl o
+
+    yn "*sigh* Whatever...I don't really get it, but at least she's having fun here, I guess"
+
+    j "If this place was so boring, why don't I show you around next time?"
+
+    j "I know a couple of spots that might seem interesting to you"
+
+    show yana pearl grin
+
+    yn "Ew, are you hitting on me?"
+
+    j "What!?"
+
+    yn "Aren't you trying to take me out?"
+
+    j "Hell no, I just don't wanna hear you whine anymore, it's annoying"
+
+    show yana pearl brat
+
+    yn "Hah! I'm gonna do it more often then"
+
+    j "Eugh..."
+
+    yn "I'm totally gonna tell Lenka you were hitting on me, nyehehehehe"
+
+    j "Please don't do that"
+
+    show yana pearl o
+
+    yn "Also what was that about you \"Knowing a couple of spots\"?"
+
+    yn "You, really? Aren't you a shut-in?"
+
+    j "I do get out sometimes!"
+
+    show yana pearl grin
+
+    yn "Like once a year maybe"
+
+    j "You're annoying"
+
+    yn "I know~ teehee~"
+
+    scene school roof
+
+    play music "audio/ponder.ogg" volume 0.3
+
+    j "Okay so this is the roof"
+
+    show yana pearl grin
+
+    yn "Woohoo~ It's so windy!"
+
+    j "Normally this place is locked. But it's summer and no one's coming up here anyway"
+
+    yn "Damn, if I pushed you over the edge, you'd totally go *Splat!*"
+
+    j "I doubt you can do that, you pipsqueak"
+
+    show yana pearl brat
+
+    yn "You wanna bet on it, asshole?"
+
+    j "I'd rather not"
+
+    yn "Heh!"
+
+    j "Anyways, you've explored every nook and cranny. Satisfied?"
+
+    show yana pearl n
+
+    yn "I guess so..."
+
+    "Yana looks serious all of a sudden"
+
+    j "Something wrong?"
+
+    show yana pearl o
+
+    yn "Kind of.  The real reason I came here was to check on Lenka"
+
+
+
+    show yana pearl n
+
+    yn "I got worried cause she wouldn't answer my calls"
+
+    yn "So I decided to come visit, and when I saw her... She looked upset about something"
+
+    yn "Something about my sister is that, she almost never feels sad about herself"
+
+    yn "She usually only gets upset when others are hurt"
+
+    j "Huh?"
+
+    yn "Back then... When I had a massive fight with Yliana"
+
+    yn "The argument got so heated, we said some things to each other that we shouldn't have"
+
+    yn "Yes we hurt each other but... The one that was most hurt was Lenka"
+
+    show yana pearl smile
+
+    yn "Fufu~ such a stupid little girl... She wasn't even in the argument"
+
+    yn "We always picked on her, but she was the one who cared the most for us..."
+
+    show yana pearl n
+
+    yn "*sigh* That's why I came here... To tell you something"
+
+    j "Me?"
+
+    yn "You're the only one in here she cares about"
+
+    yn "She probably knows something that you don't..."
+
+    yn "Something that might hurt you deeply..."
+
+    j "...."
+
+    show yana pearl o
+
+    yn "Well I don't know, it's just a hunch... I hope I'm wrong"
+
+    j "Yeah..."
+
+    show yana pearl smile
+
+    yn "Fufu~ Come on, cheer up! You look stupid with a frown"
+
+    j "Stupid? Hell no I don't!"
+
+    yn "Whatever, go fetch my grape juice, stupid"
+
+    j "Go fetch it yourself! It's probably warm right now anyways, so it's no use"
+
+    show yana pearl brat
+
+    yn "Then just buy me another one for free~"
+
+    j "Hell no, I'm not giving a nepo baby some free shit"
+
+    show yana pearl annoyed
+
+    yn "Who are you calling a nepo baby?"
+
+    j "You, you rat"
+
+    show yana pearl angry
+
+    yn "Hey screw you! I worked hard for all my shit"
+
+    j "Worked hard? Yeah right"
+
+    "Yana and I kept pestering each other for a while...."
+    $ renpy.end_replay()
+    stop music
+
+#this one is just the same as the other yelena secret, but with a little dialogue difference
+label yelena_secret_yelena_route:
+
+    play music "audio/happy jazz.mp3" volume 0.3
+
+    scene characterroom morning
+
+    "Morning, a few days later..."
+
+    j "Mnghh...."
+
+    "My phone's ringing...Who's that?"
+
+    "I pick up my phone...It's Yelena"
+
+    j "Yelena, what's up?"
+
+    y "The ceiling"
+
+    j "I's 7:00 in the morning, I just woke up"
+
+    y "Well I already woke up 3 hours ago for my shooting practice"
+
+    j "Of course you did...Wait, shooting practice? And why so early in the-?"
+
+    y "Nevermind that. Hello, it's been a while~"
+
+    j "Yeah it has been.... To be honest, I was really worried about you"
+
+    y "Fufu~ Again, I'm sorry for making you worry... But I'm doing fine now"
+
+    j "That's good.. You need anything?"
+
+    y "Your hand in marriage"
+
+    j "Wait, I thought you already claimed me as your husband?"
+
+    y "Fufu~ You already know your place! Such a good doggy"
+
+    j "Haha okay, what do you actually want?"
+
+    y "I just wanted to hear your voice, that's all"
+
+    j "WAWOOOWOOOWAOOOWAOOO... How's that?"
+
+    y "Hahaha, you sound like my pet bear"
+
+    j "P-pet bear?"
+
+    y "I also wanted to invite you for later"
+
+    j "Why, is there an occasion?"
+
+    y "No, but I... I do want to talk to you, I wanted to say something"
+
+    j "Well you can say it now"
+
+    y "Jamie...this is important"
+
+    j "O-okay...that sounds ominous, but sure... I'll meet you at-?"
+
+    y "At the park at 11:00"
+
+    j "Sounds good, I'll meet you there"
+
+    menu:
+
+        "Jamie and Yelena POV":
+            jump yelena_date_starto
+
+        "Kim, Diane and Will POV":
+            jump jamie_finds_out
+
+label lucifer:
+
+
+    scene kim cheating whore 4
+
+    "I couldn't believe my eyes..."
+
+    "I blink once or twice to see if all the things I'm seeing are real. No matter how hard I try, I can't seem to wake up from this nightmare"
+
+    scene characterroom night
+
+    j "K-Kim?"
+
+    "Her name escapes my mouth"
+
+    j "M-mom?"
+
+    "My voice slices through the room like a blade. The atmosphere comes into a halt"
+
+    show diane nshy at left
+
+
+    d "O-oh my... J-Jamie!"
+
+    "Mom was the first to look...  Kim was next, her face was a shock of horror"
+
+    "They only stare...  I look at Will, and his face was of someone with regret... or shame"
+
+    show kim nworried
+
+    k "I.... Jamie"
+
+    "I can't stand it... It's disgusting...  I decide to leave without a word"
+
+    k "Jamie wait!!"
+
+    scene black
+
+    "The rain starts pouring"
+
+    "I ran away as far as I could... I don't even care where I'll end up, I just wanna escape from this reality"
+
+
+
+
+    play ambience "audio/thunderstorm.mp3" fadein 1.0 volume 1.0
+
+    scene rain park
+
+    "My feet lead me to the park..."
+
+    "I sit down in a shaded area and check my phone..."
+
+    "Kim has been trying to call me since, but I've been ignoring it..."
+
+    "Where do I go? ...I can't go back there"
+
+    "I can't sleep in my bed again..."
+
+    "They were there... they were right there... doing it"
+
+    "...Kim..."
+
+    "I... I can't ..."
+
+    "I can't do this..."
+
+    "How long has this been going on?"
+
+    "Months? ...Years?"
+
+    "It's cold"
+
+    "I'm so alone..."
+
+    show kim necklace worried
+
+    k "Jamie..."
+
+    "Kim walks towards me"
+
+    j "H-how did you?"
+
+    show kim necklace dismay
+
+    k "Your location was on"
+
+    j "Nghh..."
+
+    "..............."
+
+    j "How long has... How long have you two-?"
+
+    k "...."
+
+    j "...Why?"
+
+    k "...."
+
+    j "Is it because I... I'm not as physically capable? Is that it?"
+
+    "Kim doesn't respond"
+
+    j "Kim...p-please tell me"
+
+    j "I don't know what to do... *sniffle*"
+
+    show kim necklace worried
+
+    k "It's... it's because I was scared"
+
+    k "I was scared of my future... with you"
+
+    j "Why? "
+
+    show kim ntear
+
+    k "Jamie... It's just... You just kept messing things up"
+
+    k "And I... I was getting tired... Tired of fixing your mess"
+
+    k "I had doubts... about our future... About MY future with you"
+
+    j "B-but, I'm doing great a-aren't I? *sniffle* I-I got a j-j-job... I-I didn't even think a-about that"
+
+    j "B-but I did anyway... *sob* B-b-because I loved you *sniffle*"
+
+    k "You were too late... Will was there for me when I was scared of everything..."
+
+    k "And then... you kept neglecting me... Not just sexually but emotionally"
+
+    k "Was I wrong for needing it from someone else?"
+
+    j "B-but... but you never... y-you never told me. You know I-I-I would've done my best for you, I would've!"
+
+    k "I'm sorry, Jamie.... But.... I think we need to stay apart"
+
+    j "No!! Please no no no! Kim... D-don't...."
+
+    k "Jamie..."
+
+    j "Kim, please don't leave me! I don't know what to do... "
+
+    j "I-I-I'm so scared... I-I.... I'm... *sniffle* I...."
+
+    "I kneel in front of Kim"
+
+
+    j "D-d-didn't you say... didn't you say, we'll be together forever?"
+
+    j "W-when we were on that ferris wheel... R-right? W-we promised each other... Kim... please d-don't leave me... I-I don't know what to do..."
+
+    hide kim
+
+    k "I'm.... sorry Jamie"
+
+    "Kim takes off the necklace I gave her..."
+
+    show kim worried
+
+    k "I'm sorry...."
+
+    j "Please... p-please... d-don't do this... Kim!"
+
+    hide kim
+
+    "Kim walks away into the rainy night"
+
+    j "K-Kim no!! D-don't... d-don't... h-hah.... fuck.... I.... I don't...know what to do...."
+
+    j "I...I fucking suck... *sniffle* I'm... I'm so fucking useless..."
 
 
 

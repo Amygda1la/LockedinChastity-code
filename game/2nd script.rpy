@@ -10404,7 +10404,7 @@ label kim_and_will_camp:
 
     play squelch "audio/fastf.mp3" volume 8.0
 
-    play moan "audio/kim kiss moan.wav" volume 1.0
+    play moan "audio/kim kiss moan.ogg" volume 1.0
 
     play bed "audio/bed sound.mp3" volume 0.7
 
@@ -10623,7 +10623,7 @@ label kim_and_will_camp:
 
     play squelch "audio/fastf.mp3" volume 8.0
 
-    play moan "audio/kim kiss moan.wav" volume 1.0
+    play moan "audio/kim kiss moan.ogg" volume 1.0
 
     play bed "audio/bed sound.mp3" volume 0.7
 
@@ -11035,7 +11035,7 @@ label cabin_timelapse:
 
     play squelch "audio/fastf.mp3" volume 8.0
 
-    play moan "audio/kim kiss moan.wav" volume 1.0
+    play moan "audio/kim kiss moan.ogg" volume 1.0
 
     k "Hannghh hannghh!! y-you...why did you come in? I was just gonna take a normal shower!!"
 
@@ -11067,7 +11067,7 @@ label cabin_timelapse:
 
     scene d4 bj
 
-    play moan "audio/kim bj.wav" volume 1.0
+    play moan "audio/kim bj.ogg" volume 1.0
 
     k "*slurp*...*suck*...*gluck*"
 
@@ -11103,7 +11103,7 @@ label cabin_timelapse:
 
     scene d5 1
 
-    play moan "audio/kim bj.wav" volume 1.0
+    play moan "audio/kim bj.ogg" volume 1.0
 
     k "*suck*...*suck*..."
 
@@ -11367,7 +11367,7 @@ label cabin_timelapse:
 
     play squelch "audio/fastf.mp3" volume 8.0
 
-    play moan "audio/kim kiss moan.wav" volume 1.0
+    play moan "audio/kim kiss moan.ogg" volume 1.0
 
     play bed "audio/bed sound.mp3" volume 0.7
 
@@ -11425,7 +11425,7 @@ label cabin_timelapse:
 
     play squelch "audio/fast plap.mp3" volume 1.0
 
-    play moan "audio/kim kiss moan.wav" volume 1.0
+    play moan "audio/kim kiss moan.ogg" volume 1.0
 
     play bed "audio/bed sound.mp3" volume 0.7
 
@@ -12888,7 +12888,7 @@ label kim_bathroom_bj:
 
     play squelch "audio/fingering1.mp3" volume 8.0
 
-    play moan "audio/kim bj.wav" volume 1.0
+    play moan "audio/kim bj.ogg" volume 1.0
 
     "So she draws her head back, and then in again, and back...she maintains a slow rhythm"
 
@@ -13000,7 +13000,7 @@ label kim_bathroom_bj:
 
     play squelch "audio/fastf.mp3" volume 8.0
 
-    play moan "audio/kim bj.wav" volume 1.0
+    play moan "audio/kim bj.ogg" volume 1.0
 
     "Kim continues sucking William off, starting off with a fast pace this time around"
 
@@ -14778,7 +14778,7 @@ label kim_love_ho:
 
     scene william kim kiss 2
 
-    play moan "audio/kim kiss moan.wav" volume 1.0
+    play moan "audio/kim kiss moan.ogg" volume 1.0
 
     k "H-hey...hah...hah...*chu*"
 
@@ -14958,7 +14958,7 @@ label kim_love_ho:
 
     play squelch "audio/fastf.mp3" volume 8.0
 
-    play moan "audio/kim kiss moan.wav" volume 1.0
+    play moan "audio/kim kiss moan.ogg" volume 1.0
 
     play bed "audio/bed sound.mp3" volume 0.7
 
@@ -18464,7 +18464,7 @@ label netorase_christmas:
 
     scene william kim kiss 2
 
-    play moan "audio/kim kiss moan.wav" volume 1.0
+    play moan "audio/kim kiss moan.ogg" volume 1.0
 
     k "Mnnghhh ahh *chu*"
 
@@ -18697,7 +18697,7 @@ label netorare_christmas:
 
     scene william kim kiss 2
 
-    play moan "audio/kim kiss moan.wav" volume 1.0
+    play moan "audio/kim kiss moan.ogg" volume 1.0
 
     k "Mnnghhh ahh *chu*"
 
@@ -21993,7 +21993,7 @@ label william_kim_valentines_nts:
 
     play squelch "audio/fingering1.mp3" volume 8.0
 
-    play moan "audio/kim bj.wav" volume 1.0
+    play moan "audio/kim bj.ogg" volume 1.0
 
     "She then pulls back, sliding her plump lips across his veiny surface once again"
 
@@ -22013,7 +22013,7 @@ label william_kim_valentines_nts:
 
     play squelch "audio/fastf.mp3" volume 8.0
 
-    play moan "audio/kim bj.wav" volume 1.0
+    play moan "audio/kim bj.ogg" volume 1.0
 
     "With reckless abandon, she bobs her head even faster, vigorously sliding her wet plump lips across his raw shaft"
 
@@ -22093,7 +22093,7 @@ label william_kim_valentines_nts:
 
     play squelch "audio/fastf.mp3" volume 8.0
 
-    play moan "audio/kim kiss moan.wav" volume 1.0
+    play moan "audio/kim kiss moan.ogg" volume 1.0
 
     "Animalistic sounds come out of her, Complimented by her outfit she embodies her role as a cow, being bred by her bull relentlessly"
 
@@ -22444,7 +22444,7 @@ label william_kim_valentines_ntr:
 
     play squelch "audio/fingering1.mp3" volume 8.0
 
-    play moan "audio/kim bj.wav" volume 1.0
+    play moan "audio/kim bj.ogg" volume 1.0
 
     "She then pulls back, sliding her plump lips across his veiny surface once again"
 
@@ -22464,7 +22464,7 @@ label william_kim_valentines_ntr:
 
     play squelch "audio/fastf.mp3" volume 8.0
 
-    play moan "audio/kim bj.wav" volume 1.0
+    play moan "audio/kim bj.ogg" volume 1.0
 
     "With reckless abandon, she bobs her head even faster, vigorously sliding her wet plump lips across his raw shaft"
 
@@ -22544,7 +22544,7 @@ label william_kim_valentines_ntr:
 
     play squelch "audio/fastf.mp3" volume 8.0
 
-    play moan "audio/kim kiss moan.wav" volume 1.0
+    play moan "audio/kim kiss moan.ogg" volume 1.0
 
     "Animalistic sounds come out of her, Complimented by her outfit she embodies her role as a cow, being bred by her bull relentlessly"
 
@@ -24963,7 +24963,7 @@ label dinner_ntr:
 
     play squelch "audio/fingering1.mp3" volume 8.0
 
-    play moan "audio/kim bj.wav" volume 1.0
+    play moan "audio/kim bj.ogg" volume 1.0
 
     "Lunging for Will's cock, she takes it all in"
 
@@ -24987,7 +24987,7 @@ label dinner_ntr:
 
     play squelch "audio/fastf.mp3" volume 8.0
 
-    play moan "audio/kim bj.wav" volume 1.0
+    play moan "audio/kim bj.ogg" volume 1.0
 
     "Kim goes faster, bracing herself as she takes it all inside. Tasting his shaft and Diane's spit on her tongue"
 
@@ -25099,7 +25099,7 @@ label dinner_ntr:
 
     play squelch "audio/fastf.mp3" volume 8.0
 
-    play moan "audio/kim kiss moan.wav" volume 1.0
+    play moan "audio/kim kiss moan.ogg" volume 1.0
 
     "Kim and Will already lost to their own desires, continue to fuck like rabbits"
 
@@ -32678,7 +32678,7 @@ label kim_island_threesome_nts:
 
     play squelch "audio/fingering1.mp3" volume 8.0
 
-    play moan "audio/kim kiss moan.wav" volume 1.0
+    play moan "audio/kim kiss moan.ogg" volume 1.0
 
     play bed "audio/bed sound.mp3" volume 0.7
 
@@ -33362,7 +33362,7 @@ label kim_island_threesome_ntr:
 
     play squelch "audio/fingering1.mp3" volume 8.0
 
-    play moan "audio/kim kiss moan.wav" volume 1.0
+    play moan "audio/kim kiss moan.ogg" volume 1.0
 
     play bed "audio/bed sound.mp3" volume 0.7
 
@@ -37075,7 +37075,7 @@ label william_gone:
         jump william_left_ntr
 
     if yelena:
-        jump goodbye
+        jump yelena_summer
 
 
 label william_left_ntr:
@@ -37838,15 +37838,13 @@ label goodbye:
 
     scene black
 
-    "Heya, Gelato here... GG Fucking EZ"
+    "She wore a Raspberry beret"
 
-    "Hey, don't say that"
+    "The kind you find in a second hand store"
 
-    "Ha, really?"
-
-    "Freaking easy"
-
-    "Okay I'll stop..."
+    "Raspberry beret"
+    
+    "And if it was warm she wouldn't wear much more"
 
     menu:
 

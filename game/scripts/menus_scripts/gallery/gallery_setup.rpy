@@ -193,6 +193,16 @@ init python:
     gallery_items.append(GalleryItem("Jamie watches", ["diane hiyah 1", "diane uma 1", "diane uma 2", "diane hiyah 4"]))
     gallery_items.append(GalleryItem("Kim Diane throatswab ", ["kim diane throatswab 1","kim diane throatswab 2","kim diane throatfuck 1", "kim diane throatfuck 2","kim diane throatfuck 1","kim diane throatswab 6", "kim diane throatfuck 3","kim diane throatfuck 4","kim diane throatfuck 2","kim diane throatfuck 1","kim diane throatswab 6","kim diane throatfuck 3","kim diane throatfuck 4", "kim diane throatswab 10"]))
     gallery_items.append(GalleryItem("Kim cheating whore", ["kim cheating whore 3", "kim submitting to will 1","kim submitting to will 2","kim cheating whore 4"]))
+    gallery_items.append(GalleryItem("Kim pumpin", ["kim pumpin 1","cruel kim 1","kim pumpin 2","kim pumpin 3","kim pumpin 4","kim pumpin 5","kim pumpin 6","kim pumpin 7","cruel kim 2","kim pumpin 8","kim pumpin 9"]))
+    gallery_items.append(GalleryItem("Jamie first gape", ["jamie gape 1","jamie gape 2","jamie gape 3","jamie gape 4","jamie gape 5","jamie gape 6","jamie first gape 2","jamie gape 7"]))
+    gallery_items.append(GalleryItem("Jamie first blowjob", ["jamie real bj 0","jamie real bj 1","jamie real bj 2","jamie real bj 3","jamie real bj 4","jamie real bj 5","jamie vacuum 1","jamie vacuum 2","jamie real bj 8","jamie real bj 9"]))
+    gallery_items.append(GalleryItem("Kim gives Blowjob in front of Jamie", ["kim bj ignore 1","kim bj ignore 2","kim bj ignore 2","kim bobbin 1","kim bobbin 2", "kim bj ignore 4", "kim bj ignore 3", "kim bj ignore 5"]))
+    gallery_items.append(GalleryItem("Jamie first take", ["jamie first take 1","jamie first take 2","jamie first take 3","jamie first will 1","jamie first take 8","jamie first take 9"]))
+    gallery_items.append(GalleryItem("Jamie and Will casual", ["jamie casual 1","jamie casual 2","jamie bed sex 1","jamie bed sex 2","jamie casual 4"]))
+    gallery_items.append(GalleryItem("Jamie and Will bath", ["jamie shower fuck 1","jamie shower fuck 2","jamie will bath 1", "jamie shower fuck 3"]))
+    gallery_items.append(GalleryItem("Jamie forest sex", ["jamie forest 1","jamie forest 1","jamie forest 2","jamie forest 3", "jamie forest seggs 2", "jamie forest 4", "jamie forest 5", "jamie forest 6"]))
+    gallery_items.append(GalleryItem("Yelena's new hair", ["yelena hairtie 1","yelena hairtie 2"]))
+    gallery_items.append(GalleryItem("Yelena is a nerd", ["yelena nerd 1","yelena nerd 2"]))
 
 
     for gallery_item in gallery_items:
