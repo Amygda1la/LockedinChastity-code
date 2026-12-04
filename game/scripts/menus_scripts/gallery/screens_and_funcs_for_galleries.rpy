@@ -1,13 +1,14 @@
+
+default replay_manager_switch = False
+default gallery_manager_switch = False
+
+
+define maxnumx = 3
+define maxnumy = 3
+define maxthumbx = config.screen_width / (maxnumx + 1)
+define maxthumby = config.screen_height / (maxnumy + 1)
+define maxperpage = maxnumx * maxnumy
 init python:
-    maxnumx = 3
-    maxnumy = 3
-    maxthumbx = config.screen_width / (maxnumx + 1)
-    maxthumby = config.screen_height / (maxnumy + 1)
-    maxperpage = maxnumx * maxnumy
-    replay_manager_switch = False
-    gallery_manager_switch = False
-
-
     def unlock_page_scenes_not_clickable(scenes_list, page, menu_name):
      first_elem = page * 9
      last_elem = first_elem + 9
@@ -241,9 +242,9 @@ define info_pos_x = [640, 1290, 1940]
 
 
 # # #pos positions pixel close enough!
-default gx1 = 640 #1280x720
+define gx1 = 640 #1280x720
 # # #changed to lift all thumbs a bit app to make place for buttons
-default gy1 = 10 #1280x720
+define gy1 = 10 #1280x720
 # #default gx1 = 460 #1920x1080
 #default gy1 = 30 #1920x1080
 

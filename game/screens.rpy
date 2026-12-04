@@ -79,174 +79,47 @@ style frame:
 ################################################################################
 
 
-## Say screen ##################################################################
-##
-## The say screen is used to display dialogue to the player. It takes two
-## parameters, who and what, which are the name of the speaking character and
-## the text to be displayed, respectively. (The who parameter can be None if no
-## name is given.)
-##
-## This screen must create a text displayable with id "what", as Ren'Py uses
-## this to manage text display. It can also create displayables with id "who"
-## and id "window" to apply style properties.
-##
-## https://www.renpy.org/doc/html/screen_special.html#say
-#changed. added text_hidden check
+
+# default current_speaker = None
 
 
 
-
-
-############################## base say screen #################################
-################################################################################
-
-
-# default text_hidden = False
-# transform hide_say:
-#     alpha 0.0
-
-# screen say(who, what):
-#     style_prefix "say"
-
-#     window:
-#         id "window"
-
-#         if text_hidden:
-#             at hide_say
-
-#         if who is not None:
-
-#             window:
-#                 id "namebox"
-#                 style "namebox"
-#                 text who id "who"
-
-#         text what id "what"
-
-
-#     ## If there's a side image, display it above the text. Do not display on the
-#     ## phone variant - there's no room.
-#     if not renpy.variant("small"):
-#         add SideImage() xalign 0.0 yalign 1.0
-
-
-# ## Make the namebox available for styling through the Character object.
 # init python:
-#     config.character_id_prefixes.append('namebox')
 
-# style window is default
-# style say_label is default
-# style say_dialogue is default
-# style say_thought is say_dialogue
+#     def location_of_speaker(image_tag):
+#         image_bounds = renpy.get_image_bounds(image_tag)
+#         if image_bounds == None:
+#             return 440
+#         elif image_bounds[2] > 1500:
+#             return 1100
+#         elif image_bounds[0] < absolute(740):
+#             return 440
+#         elif  absolute(740) <= image_bounds[0] < absolute(1200):
+#             return 1100
+#         else:
+#             return 1800    
+        
 
-# style namebox is default
-# style namebox_label is say_label
+        
 
-
-# style window:
-#     xalign 0.5
-#     xfill True
-#     yalign gui.textbox_yalign
-#     ysize gui.textbox_height
-
-#     background Image("gui/textbox.png", xalign=0.5, yalign=1.0)
-
-# style namebox:
-#     xpos gui.name_xpos
-#     xanchor gui.name_xalign
-#     xsize gui.namebox_width
-#     ypos gui.name_ypos
-#     ysize gui.namebox_height
-
-#     background Frame("gui/namebox.png", gui.namebox_borders, tile=gui.namebox_tile, xalign=gui.name_xalign)
-#     padding gui.namebox_borders.padding
-
-# style say_label:
-#     properties gui.text_properties("name", accent=True)
-#     xalign gui.name_xalign
-#     yalign 0.5
-
-# style say_dialogue:
-#     properties gui.text_properties("dialogue")
-
-#     xpos gui.dialogue_xpos
-#     xsize gui.dialogue_width
-#     ypos gui.dialogue_ypos
-
-#     adjust_spacing False
-
-##########################################################################################################
-##########################################################################################################
-
-
-################################################# GUI BASE VARS  ####################################################
-
-# define gui.textbox_height = 370
-
-# ## The placement of the textbox vertically on the screen. 0.0 is the top, 0.5 is
-# ## center, and 1.0 is the bottom.
-# define gui.textbox_yalign = 1.0
-
-
-# ## The placement of the speaking character's name, relative to the textbox.
-# ## These can be a whole number of pixels from the left or top, or 0.5 to center.
-# define gui.name_xpos = 480
-# define gui.name_ypos = 0
-
-# ## The horizontal alignment of the character's name. This can be 0.0 for left-
-# ## aligned, 0.5 for centered, and 1.0 for right-aligned.
-# define gui.name_xalign = 0.0
-
-# ## The width, height, and borders of the box containing the character's name, or
-# ## None to automatically size it.
-# define gui.namebox_width = None
-# define gui.namebox_height = None
-
-# ## The borders of the box containing the character's name, in left, top, right,
-# ## bottom order.
-# define gui.namebox_borders = Borders(5, 5, 5, 5)
-
-# ## If True, the background of the namebox will be tiled, if False, the
-# ## background of the namebox will be scaled.
-# define gui.namebox_tile = False
-
-
-# ## The placement of dialogue relative to the textbox. These can be a whole
-# ## number of pixels relative to the left or top side of the textbox, or 0.5 to
-# ## center.
-# define gui.dialogue_xpos = 536
-# define gui.dialogue_ypos = 100
-
-# ## The maximum width of dialogue text, in pixels.
-# define gui.dialogue_width = 1488
-
-# ## The horizontal alignment of the dialogue text. This can be 0.0 for left-
-# ## aligned, 0.5 for centered, and 1.0 for right-aligned.
-# define gui.dialogue_text_xalign = 0.0
-
-################################################################################################################
-################################################################################################################
-
-default text_hidden = False
-
-
-transform hide_say:
- alpha 0.0
-
-
+################################################################################
+## Say screen for PC
+################################################################################
 
 
 screen say(who, what, character_color = "#000000"):
     style_prefix "say"
-    # text "[renpy.get_image_bounds('kim')]"
+    # $current_speaker = renpy.get_say_image_tag()
+    # if current_speaker != None:
+    #     $namebox_pos_x = location_of_speaker(current_speaker)
+    # else:
+    #     $namebox_pos_x = 440    
 
-     
+
     window:
         id "window"
-        if text_hidden:
-         at hide_say
         window:
-         style "text_outline"
+         style "textbox"
          background Transform(Frame("gui/in_game_gui/textbox_outline2.webp",44, 44, tile = False))
          # foreground backgrounTransform(Frame("gui/in_game_gui/textbox_fill_frame.webp", 44, 44), alpha = 0.7)
          $text_len = len(renpy.filter_text_tags(what, allow=[]))
@@ -256,68 +129,35 @@ screen say(who, what, character_color = "#000000"):
           window:
            style "text_inside"
            text what id "what"
-        if who is not None:
+        if who is not None: 
          window:
           id "namebox"
           style "namebox"
           padding (80, 25, 80, 25)
           background Fixed(
-           Transform(Frame("gui/in_game_gui/namebox_fill.webp",15,15), alpha=1),
+           Transform(Frame("gui/in_game_gui/namebox_fill.webp",15,15)),
            Frame("gui/in_game_gui/namebox_outline.webp", 15, 15))
           text who id "who":
             color "#000000"
             kerning 1.5
             outlines [(1, "#ababab",2,2)]
 
-         # add "gui/in_game_gui/textbox_arrow1.webp" at transform:
-         #  pos (365,-10)
 
 
-        # window:
-        #  style "text_outline"
-        #  background Transform(Frame("gui/in_game_gui/textbox_outline1.webp",44, 44, tile = True))
-
-        #  # foreground backgrounTransform(Frame("gui/in_game_gui/textbox_fill_frame.webp", 44, 44), alpha = 0.7)
-        #  $text_len = len(renpy.filter_text_tags(what, allow=[]))
-        #  window:
-        #   xsize (gui.dialogue_width_long if text_len > 190 else gui.dialogue_width)
-
-        #   style "text_inline"
-        #   window:
-        #    style "text_inside"
-        #    text what id "what"
+################################################################################
+## Say screen for Mobile Phones
+################################################################################
 
 
+transform hide_say:
+    alpha 0.0
+
+default text_hidden = False
 
 
-        ###############standart textbox########################
-        #   window:
-        #  style "text_outline"
-        #  # foreground backgrounTransform(Frame("gui/in_game_gui/textbox_fill_frame.webp", 44, 44), alpha = 0.7)
-        #  $text_len = len(renpy.filter_text_tags(what, allow=[]))
-        #  window:
-        #   xsize (gui.dialogue_width_long if text_len > 190 else gui.dialogue_width)
-
-        #   style "text_inline"
-        #   window:
-        #    style "text_inside"
-        #    text what id "what"
-        # if who is not None:
-        #  add "gui/in_game_gui/textbox_arrow1.webp" at transform:
-        #   pos (365,-10)
-        ###########################################################
-
-
-
-
-    ## If there's a side image, display it above the text. Do not display on the
-    ## phone variant - there's no room.
-    # if not renpy.variant("small"):
-    #     add SideImage() xalign 0.0 yalign 1.0
 screen say(who, what, character_color="#000000"):
     variant "small"
     style_prefix "say"
-
     window:
         id "window"
         xfill True
@@ -353,14 +193,14 @@ style namebox_label is say_label
 style window:
     xalign 0.5
     xfill True
-    yalign gui.textbox_yalign
-    ysize gui.textbox_height
+    yalign 1.0
+    ysize 370
     # background Transform(Image("gui/textbox.webp", xalign=0.5, yalign=1.0), alpha = 1)
 
 style namebox:
-    xpos gui.name_xpos_pc
-    ypos gui.name_ypos_pc
-    padding gui.namebox_borders_pc.padding
+    xpos 500
+    ypos 15
+    padding (40, 40, 40, 40)
 
 
 
@@ -368,21 +208,20 @@ style namebox:
 style text_inline:
  background Transform(Frame("gui/in_game_gui/textbox_fill2.webp", 44, 44), alpha = 0.7)
 
-style text_outline:
- pos (gui.text_outline_xpos,gui.text_outline_ypos)
- # background Frame("gui/textbox_outline6.webp")
- # padding gui.text_outline_borders.padding
+style textbox:
+    xalign 0.5
+    ypos 90
 
 style text_inside:
  yalign 0.5
- padding gui.inside_text_borders.padding
+ padding (60,60,40,60)
 ##############################################
 
 
 
 style say_label:
     properties gui.text_properties("name", accent=True)
-    xalign gui.name_xalign
+    xalign 0.5
     yalign 0.5
 
 style say_dialogue:
@@ -571,29 +410,37 @@ style quicktest_button_text is quick_button_text:
 screen quick_menu():
     zorder 100
     if quick_menu:
+        # frame:
+        #  background Frame("gui/in_game_gui/persona_in_game_menu_box_left.webp")
+        #  padding (15, 15, 40, 15)
+        #  yalign 1.0
+        #  xalign 0
+        #  has hbox
+        #  style_prefix "quicktest"
+        #  textbutton _("Back") action Rollback()
+        #  textbutton _("History") action ShowMenu('history')
+        #  textbutton _("Skip") action Skip() alternate Skip(fast=True, confirm=True)
+        #  textbutton _("Auto") action Preference("auto-forward", "toggle")
         frame:
-         background Frame("gui/in_game_gui/persona_in_game_menu_box_left.webp")
-         padding (15, 15, 40, 15)
-         yalign 1.0
+         background Frame("gui/in_game_gui/persona_in_game_menu_box_left.webp", 15, 15)
+         padding (0, 15, 15, 15)
          xalign 0
-         has hbox
-         style_prefix "quicktest"
-         textbutton _("Back") action Rollback()
-         textbutton _("History") action ShowMenu('history')
-         textbutton _("Skip") action Skip() alternate Skip(fast=True, confirm=True)
-         textbutton _("Auto") action Preference("auto-forward", "toggle")
-        frame:
-         background Frame("gui/in_game_gui/persona_in_game_menu_box_right.webp", 15, 15)
-         padding (25, 15, 40, 15)
-         xalign 1.0
          yalign 1.0
-         has hbox
-         # style_prefix "quick"
-         style_prefix "quicktest"
-         textbutton _("Save") action ShowMenu('save')
-         textbutton _("Q.Save") action QuickSave()
-         textbutton _("Q.Load") action QuickLoad()
-         textbutton _("Prefs") action ShowMenu('preferences')
+         vbox:
+            hbox:
+                # style_prefix "quick"
+                style_prefix "quicktest"
+                textbutton _("Save") action ShowMenu('save')
+                textbutton _("Q.Save") action QuickSave()
+                textbutton _("Q.Load") action QuickLoad()
+                textbutton _("Prefs") action ShowMenu('preferences')
+            hbox:
+                style_prefix "quicktest"
+                textbutton _("Back") action Rollback()
+                textbutton _("History") action ShowMenu('history')
+                textbutton _("Skip") action Skip() alternate Skip(fast=True, confirm=True)
+                textbutton _("Auto") action Preference("auto-forward", "toggle")
+
 
 
 ## This code ensures that the quick_menu screen is displayed in-game, whenever
@@ -1859,6 +1706,7 @@ define bubble.expand_area = {
 
 
 
+
 ################################################################################
 ## Mobile Variants
 ################################################################################
@@ -1867,12 +1715,12 @@ style pref_vbox:
     variant "medium"
     xsize 900
 
+
 ## Since a mouse may not be present, we replace the quick menu with a version
 ## that uses fewer and bigger buttons that are easier to touch.
 #changed added hide and show buttons
 screen quick_menu():
     variant "touch"
-
     zorder 100
 
     if quick_menu:
