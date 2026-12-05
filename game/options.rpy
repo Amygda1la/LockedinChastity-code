@@ -4,6 +4,43 @@
 ## them. Lines beginning with a single '#' mark are commented-out code, and you
 ## may want to uncomment them when appropriate.
 
+###############################################################################
+## Custom Keybinds
+###############################################################################
+
+default preferences.fullscreen = True
+
+init python:
+    config.keymap['screenshot'] = [
+        'alt_K_s',             
+        'alt_shift_K_s',       
+        'noshift_alt_K_s',     
+    ]
+    config.keymap['dismiss'].append('K_e')
+    config.keymap['dismiss'].append('repeat_K_e')
+
+    config.keymap['rollback'].append('K_q')
+    config.keymap['rollback'].append('repeat_K_q')
+
+    config.keymap['self_voicing'] = []
+    config.keymap['debug_voicing'] = []
+
+    config.keymap['toggle_fullscreen'] = ['K_v', 'alt_K_RETURN', 'K_F11']
+
+    config.keymap['button_select'].append('K_f')
+    
+    config.keymap['director'] = ['noshift_K_g']
+
+    config.keymap['focus_up'].extend(['K_w', 'repeat_K_w'])
+    config.keymap['focus_left'].extend(['K_a', 'repeat_K_a'])
+    config.keymap['focus_down'].extend(['K_s', 'repeat_K_s'])
+    config.keymap['focus_right'].extend(['K_d', 'repeat_K_d'])
+
+    config.hard_rollback_limit = 200   
+    config.rollback_length = 200   
+
+
+
 
 ## Basics ######################################################################
 

@@ -6,6 +6,7 @@ init offset = -1
 ## Styles
 ################################################################################
 
+
 style default:
     properties gui.text_properties()
     language gui.language
@@ -315,27 +316,15 @@ screen choice(items):
   spacing 50
   for n, i in enumerate(items):
    $ offset = 1000 if n % 2 == 0 else -1000
-   # if "Kim" in i.caption:
-   #  $ art = Transform("gui/button/test_kim_choice.webp", fit="cover", align=(0.5, 0.5))
-   # else:
-   # Solid("#CF3C9B")
    $x_text_size = len(i[0]) * 24 + 30
-   # if "Kim" in i.caption:
-   #  $hov = "gui/characters_hovers/kim_hover.webp"
-   # elif "Jamie" in i.caption:
-   #  $hov = "gui/characters_hovers/jamie_hover.webp"
-   # elif "Diane" in i.caption:
-   #  $hov = "gui/characters_hovers/diane_hover.webp"
-   # elif "Yelena" in i.caption:
-   #  $hov = "gui/characters_hovers/yelena_hover.webp"
-   # else:
-   #  $hov = "gui/characters_hovers/hover_550.webp"
    button:
     xalign 0.5
     xysize (x_text_size, 80)
     padding (0, 0)
     background None
     action i.action
+    if n == 0:
+        default_focus True
     at menu_item(0.1 * n, offset)
     fixed:
      text i.caption size 40 color "#000000" align (0.5, 0.5)
@@ -371,34 +360,6 @@ style choice_button_text is default:
 ## menus.
 
 
-
-#################################### BASE QUICK MENU #########################################################################
-
-# screen quick_menu():
-
-#     ## Ensure this appears on top of other screens.
-#     zorder 100
-
-#     if quick_menu:
-
-#         hbox:
-#             style_prefix "quick"
-
-#             xalign 0.5
-#             yalign 1.0
-
-#             textbutton _("Back") action Rollback()
-#             textbutton _("History") action ShowMenu('history')
-#             textbutton _("Skip") action Skip() alternate Skip(fast=True, confirm=True)
-#             textbutton _("Auto") action Preference("auto-forward", "toggle")
-#             textbutton _("Save") action ShowMenu('save')
-#             textbutton _("Q.Save") action QuickSave()
-#             textbutton _("Q.Load") action QuickLoad()
-#             textbutton _("Prefs") action ShowMenu('preferences')
-
-###########################################################################################################################################
-###########################################################################################################################################
-
 style quicktest_button is quick_button
 
 style quicktest_button_text is quick_button_text:
@@ -410,36 +371,26 @@ style quicktest_button_text is quick_button_text:
 screen quick_menu():
     zorder 100
     if quick_menu:
-        # frame:
-        #  background Frame("gui/in_game_gui/persona_in_game_menu_box_left.webp")
-        #  padding (15, 15, 40, 15)
-        #  yalign 1.0
-        #  xalign 0
-        #  has hbox
-        #  style_prefix "quicktest"
-        #  textbutton _("Back") action Rollback()
-        #  textbutton _("History") action ShowMenu('history')
-        #  textbutton _("Skip") action Skip() alternate Skip(fast=True, confirm=True)
-        #  textbutton _("Auto") action Preference("auto-forward", "toggle")
         frame:
          background Frame("gui/in_game_gui/persona_in_game_menu_box_left.webp", 15, 15)
          padding (0, 15, 15, 15)
          xalign 0
          yalign 1.0
          vbox:
+            spacing 10
             hbox:
                 # style_prefix "quick"
                 style_prefix "quicktest"
                 textbutton _("Save") action ShowMenu('save')
                 textbutton _("Q.Save") action QuickSave()
                 textbutton _("Q.Load") action QuickLoad()
-                textbutton _("Prefs") action ShowMenu('preferences')
+                textbutton _("prefs") action ShowMenu('preferences')
             hbox:
                 style_prefix "quicktest"
-                textbutton _("Back") action Rollback()
                 textbutton _("History") action ShowMenu('history')
-                textbutton _("Skip") action Skip() alternate Skip(fast=True, confirm=True)
                 textbutton _("Auto") action Preference("auto-forward", "toggle")
+                textbutton _("Back") action Rollback()
+                textbutton _("Skip") action Skip() alternate Skip(fast=True, confirm=True)
 
 
 
@@ -470,7 +421,6 @@ style quick_button_text:
 ## to other menus, and to start the game.
 
 screen navigation():
-
     vbox:
         style_prefix "navigation"
 
@@ -516,7 +466,6 @@ screen navigation():
             textbutton _("Help") action ShowMenu("help")
 
         if renpy.variant("pc"):
-
             ## The quit button is banned on iOS and unnecessary on Android and
             ## Web.
             textbutton _("Quit") action Quit(confirm=not main_menu)
@@ -812,7 +761,7 @@ screen file_slots(title):
             ## The page name, which can be edited by clicking on a button.
             button:
                 style "page_label"
-
+                keyboard_focus False
                 key_events True
                 xalign 0.5
                 action page_name_value.Toggle()
