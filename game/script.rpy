@@ -1039,7 +1039,6 @@ label start:
 
     scene characterroom night
 label replay_alex_doggy:
-
     "Oh It's already late...I need to sleep or Kim will scold me tomorrow for being late again..."
 
     "But..."
@@ -1873,7 +1872,6 @@ label replay_alex_doggy:
             jump kim_pov1
 
 label jamie_pov1:
-
         scene black
 
         "...I messed up"
@@ -2115,7 +2113,6 @@ label jamie_pov1:
         jump reconciliation
 
 label kim_pov1:
-
             scene schoolfield morning
 
             "Kim's practice went just like usual...but with more pressure due to a game coming up soon"
@@ -2810,7 +2807,6 @@ label kim_pov1:
             jump reconciliation
 
 label reconciliation:
-
     scene park morning
 
     b "Hey stupid!!!"
@@ -3134,7 +3130,6 @@ label reconciliation:
 
     stop music
 label replay_kim_jamie_handjob:
-
 
     scene classroom2 morning
 
@@ -4495,7 +4490,6 @@ label replay_sleepover:
     stop music
 
 label sleepover:
-
     play music "audio/melancholy.mp3" volume 0.5
     scene jamieandwill cuddlenight
 
@@ -5839,7 +5833,6 @@ label will_transfer:
             jump kim_pov2
 
 label kim_pov2:
-
     scene kimbed
 
     "A few days later..."
@@ -6110,7 +6103,6 @@ label kim_pov2:
     jump kim_date3
 
 label diane_pov1:
-
     scene dianeroom
 
     show diane blush nightgown
@@ -6203,6 +6195,7 @@ label diane_pov1:
     jump knock
 
 label jamie_pov2:
+
     scene livingroom night
 
     "A few days later"
@@ -6346,7 +6339,6 @@ label jamie_pov2:
     jump knock
 
 label knock:
-
     scene hallway night
 
     show diane sweaty nightgown
@@ -6431,7 +6423,6 @@ label knock:
     $ renpy.end_replay()
 
 label kim_date3:
-
     scene downtown mall
 
     play music "audio/happy jazz.mp3" volume 0.5
@@ -6928,7 +6919,6 @@ label kim_date3:
             jump kim_and_jamie_sex1_kim_pov1
 
 label kim_and_jamie_sex1:
-
     scene kim and jamie standing
 
     play music "audio/melancholy.mp3" volume 0.5

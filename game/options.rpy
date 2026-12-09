@@ -12,9 +12,9 @@ default preferences.fullscreen = True
 
 init python:
     config.keymap['screenshot'] = [
-        'alt_K_s',             
-        'alt_shift_K_s',       
-        'noshift_alt_K_s',     
+        'alt_K_s',
+        'alt_shift_K_s',
+        'noshift_alt_K_s',
     ]
     config.keymap['dismiss'].append('K_e')
     config.keymap['dismiss'].append('repeat_K_e')
@@ -27,8 +27,8 @@ init python:
 
     config.keymap['toggle_fullscreen'] = ['K_v', 'alt_K_RETURN', 'K_F11']
 
-    config.keymap['button_select'].append('K_f')
-    
+    config.keymap['button_select'].append('K_e')
+
     config.keymap['director'] = ['noshift_K_g']
 
     config.keymap['focus_up'].extend(['K_w', 'repeat_K_w'])
@@ -36,8 +36,13 @@ init python:
     config.keymap['focus_down'].extend(['K_s', 'repeat_K_s'])
     config.keymap['focus_right'].extend(['K_d', 'repeat_K_d'])
 
-    config.hard_rollback_limit = 200   
-    config.rollback_length = 200   
+    config.hard_rollback_limit = 100
+    config.rollback_length = 100
+
+    # config.overlay_screens
+    config.autosave_slots = 8
+    config.autosave_on_quit = False
+
 
 
 

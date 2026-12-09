@@ -82,22 +82,34 @@ define gui.notify_text_size = 32
 
 ## The size of the game's title.
 define gui.title_text_size = 100
+define gui.title_xalign = 0.5
+define gui.title_yalign = 0.2
 
 
 ## Main and Game Menus #########################################################
 
 ## The images used for the main and game menus.
 # define gui.main_menu_background = "gui/main_menu.png"
-define gui.main_menu_background = "gui/main_menu.webp"
-define gui.game_menu_background = "gui/game_menu.png"
 
+
+
+# define gui.main_menu_background = "gui/main_menu.webp"
+# define gui.game_menu_background = "gui/game_menu.png"
+
+define game_menu = "gui/menus/menu_purple_edges.webp"
+define game_menu_shadow = "gui/menus/menu_purple_edges_shadows.webp"
+
+
+
+# default main_menu_back = renpy.random.choice(list_of_all_backs)
+# define list_of_all_backs = renpy.list_files()[245:571]
 
 
 ############################################################################################
 
 
-
 ##textbox style things #########################################################
+
 
 # define gui.textbox_height = 370
 
@@ -128,8 +140,6 @@ define gui.game_menu_background = "gui/game_menu.png"
 # ## background of the namebox will be scaled.
 # define gui.namebox_tile = False
 
-
-
 ## Dialogue ####################################################################
 ##
 ## These variables control how dialogue is displayed on the screen one line at a
@@ -147,6 +157,9 @@ define gui.dialogue_width_long = 1800
 ## The horizontal alignment of the dialogue text. This can be 0.0 for left-
 ## aligned, 0.5 for centered, and 1.0 for right-aligned.
 define gui.dialogue_text_xalign = 0.0
+
+#########################################################################################
+
 
 
 
@@ -257,7 +270,7 @@ define gui.file_slot_rows = 2
 
 ## The position of the left side of the navigation buttons, relative to the left
 ## side of the screen.
-define gui.navigation_xpos = 80
+define gui.navigation_xalign = 0.5
 
 ## The vertical position of the skip indicator.
 define gui.skip_ypos = 20
@@ -269,7 +282,7 @@ define gui.notify_ypos = 90
 define gui.choice_spacing = 44
 
 ## Buttons in the navigation section of the main and game menus.
-define gui.navigation_spacing = 8
+define gui.navigation_spacing = 12
 
 ## Controls the amount of spacing between preferences.
 define gui.pref_spacing = 20

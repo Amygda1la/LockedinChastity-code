@@ -6,7 +6,6 @@ init offset = -1
 ## Styles
 ################################################################################
 
-
 style default:
     properties gui.text_properties()
     language gui.language
@@ -98,15 +97,14 @@ style frame:
 #         elif  absolute(740) <= image_bounds[0] < absolute(1200):
 #             return 1100
 #         else:
-#             return 1800    
-        
+#             return 1800
 
-        
+
+
 
 ################################################################################
 ## Say screen for PC
 ################################################################################
-
 
 screen say(who, what, character_color = "#000000"):
     style_prefix "say"
@@ -114,15 +112,12 @@ screen say(who, what, character_color = "#000000"):
     # if current_speaker != None:
     #     $namebox_pos_x = location_of_speaker(current_speaker)
     # else:
-    #     $namebox_pos_x = 440    
-
-
+    #     $namebox_pos_x = 440
     window:
         id "window"
         window:
          style "textbox"
          background Transform(Frame("gui/in_game_gui/textbox_outline2.webp",44, 44, tile = False))
-         # foreground backgrounTransform(Frame("gui/in_game_gui/textbox_fill_frame.webp", 44, 44), alpha = 0.7)
          $text_len = len(renpy.filter_text_tags(what, allow=[]))
          window:
           xsize (gui.dialogue_width_long if text_len > 190 else gui.dialogue_width)
@@ -130,7 +125,7 @@ screen say(who, what, character_color = "#000000"):
           window:
            style "text_inside"
            text what id "what"
-        if who is not None: 
+        if who is not None:
          window:
           id "namebox"
           style "namebox"
@@ -148,6 +143,7 @@ screen say(who, what, character_color = "#000000"):
 ################################################################################
 ## Say screen for Mobile Phones
 ################################################################################
+
 
 
 transform hide_say:
@@ -409,8 +405,6 @@ style quick_button:
 
 style quick_button_text:
     properties gui.button_text_properties("quick_button")
-
-
 ################################################################################
 ## Main and Game Menu Screens
 ################################################################################
@@ -420,20 +414,25 @@ style quick_button_text:
 ## This screen is included in the main and game menus, and provides navigation
 ## to other menus, and to start the game.
 
+define navigation_back = "gui/menus/main_menu_center_back.webp"
+
 screen navigation():
+    add navigation_back:
+        alpha 0.8
     vbox:
         style_prefix "navigation"
-
-        xpos gui.navigation_xpos
-        yalign 0.5
+        xalign gui.navigation_xalign
+        yalign 0.7
 
         spacing gui.navigation_spacing
 
         if main_menu:
+            # textbutton _("Continue") action [Function(route_remember, persistent.active_route),Start(persistent.continue_jump_label)]
+            # textbutton _("continue") action QuickLoad(confirm = False)
+            textbutton _("Continue") action FileLoad("1", "auto"):
+                default_focus True
             textbutton _("Start") action Start()
             textbutton _("New content") action Start("new_content")
-            # textbutton _("New content") action ShowMenu("latest_updates")
-            # textbutton _("Chapters") action NullAction()
 
         else:
 
@@ -487,16 +486,137 @@ style navigation_button_text:
 ##
 ## https://www.renpy.org/doc/html/screen_special.html#main-menu
 
+#### Main menu images ####
+define yelena_fashion_timelapse = ["gui/menus/yelena_fashion_1.webp","gui/menus/yelena_fashion_2.webp","gui/menus/yelena_fashion_3.webp","gui/menus/yelena_fashion_4.webp","gui/menus/yelena_fashion_5.webp","images/cges/0.57/no seggs/yelena dressup/yelena dressup 3.webp"]
+define kim_diane_beach_timelapse = ["gui/menus/kim_diane_beach_1.webp","gui/menus/kim_diane_beach_2.webp","gui/menus/kim_diane_beach_3.webp","gui/menus/kim_diane_beach_4.webp","images/cges/camping/no seggs/nice view.webp"]
+define jamie_cat_timelapse = ["gui/menus/jamie_cat_1.webp","gui/menus/jamie_cat_2.webp","gui/menus/jamie_cat_3.webp","gui/menus/jamie_cat_4.webp","images/cges/0.55/no seggs/push down 1.webp","images/cges/0.55/no seggs/push down 2.webp"]
+define jamie_ponder_timelapse = ["gui/menus/jamie_ponder_1.webp","gui/menus/jamie_ponder_2.webp","gui/menus/jamie_ponder_3.webp","gui/menus/jamie_ponder_4.webp","images/cges/0.52/no seggs/jamie ponder/jamie ponder 2.webp","images/cges/0.52/no seggs/jamie ponder/jamie ponder 1.webp","images/cges/0.52/no seggs/jamie ponder/jamie ponder 3.webp","images/cges/0.52/no seggs/jamie ponder/jamie ponder 4.webp"]
+define gray_paper = "gui/menus/gray_paper.webp"
+define menu_shadows = "gui/menus/menu_purple_edges_shadows.webp"
+
+#### game menu images ####
+define game_menu = "gui/menus/menu_purple_edges.webp"
+define game_menu_shadow = "gui/menus/menu_purple_edges_shadows.webp"
+
+
+#### main menu transforms ####
+define main_menu_dissolve = Dissolve(2)
+
+# init python:
+    # def changeable_background(background,start_of_transform,start_of_anim):
+    #     new_random_background = renpy.displayable(renpy.random.choice(list_of_all_backs))
+    #     background.set_child(new_random_background)
+    #     store.current_background = new_random_background
+    #     return None
+
+
+transform main_menu_animation:
+    contains:
+        contains:
+            gray_paper
+        contains:
+            alpha 0
+            menu_shadows
+            block:
+                easein 4 alpha 1
+                easeout 4 alpha 0
+                pause 5
+                repeat
+        contains:
+            choice 1.0:
+                yelena_fashion_timelapse[0] with main_menu_dissolve
+                pause 5
+                yelena_fashion_timelapse[1] with main_menu_dissolve
+                pause 5
+                yelena_fashion_timelapse[2] with main_menu_dissolve
+                pause 5
+                yelena_fashion_timelapse[3] with main_menu_dissolve
+                pause 5
+                yelena_fashion_timelapse[4] with main_menu_dissolve
+                pause 5
+                yelena_fashion_timelapse[5] with main_menu_dissolve
+                pause 5
+
+            choice 1.0:
+                kim_diane_beach_timelapse[0] with main_menu_dissolve
+                pause 5
+                kim_diane_beach_timelapse[1] with main_menu_dissolve
+                pause 5
+                kim_diane_beach_timelapse[2] with main_menu_dissolve
+                pause 5
+                kim_diane_beach_timelapse[3] with main_menu_dissolve
+                pause 5
+                kim_diane_beach_timelapse[4] with main_menu_dissolve
+                pause 5
+
+            choice 1.0:
+                jamie_cat_timelapse[0] with main_menu_dissolve
+                pause 5
+                jamie_cat_timelapse[1] with main_menu_dissolve
+                pause 5
+                jamie_cat_timelapse[2] with main_menu_dissolve
+                pause 5
+                jamie_cat_timelapse[3] with main_menu_dissolve
+                pause 5
+                jamie_cat_timelapse[4] with Dissolve(1)
+                pause 5
+                jamie_cat_timelapse[5] with Dissolve(1)
+                pause 5
+            choice 1.0:
+                jamie_ponder_timelapse[0] with main_menu_dissolve
+                pause 5
+                jamie_ponder_timelapse[1] with main_menu_dissolve
+                pause 5
+                jamie_ponder_timelapse[2] with main_menu_dissolve
+                pause 5
+                jamie_ponder_timelapse[3] with main_menu_dissolve
+                pause 5
+                jamie_ponder_timelapse[4] with main_menu_dissolve
+                pause 5
+                jamie_ponder_timelapse[5] with Dissolve(1)
+                pause 5
+                jamie_ponder_timelapse[6] with Dissolve(1)
+                pause 5
+                jamie_ponder_timelapse[7] with Dissolve(1)
+                pause 5
+            repeat
+transform game_menu_animated:
+    contains:
+        alpha 1
+        game_menu
+        block:
+            easein 7 alpha 0.9
+            easeout 7 alpha 1
+            pause 5
+            repeat
+    contains:
+        alpha 0
+        game_menu_shadow
+        block:
+            easein 7 alpha 1
+            easeout 7 alpha 0
+            pause 5
+            repeat
+
+
+screen menu_back():
+    zorder -10
+    add main_menu_animation
+
+
 screen main_menu():
 
     ## This ensures that any other menu screen is replaced.
     tag menu
 
-    add gui.main_menu_background
-
+    on "show" action Show("menu_back")
+    on "hide"  action Hide("menu_back")
+    # add gui.main_menu_background
+    # add main_menu_animation
+    # add main_menu_animation
     ## This empty frame darkens the main menu.
-    frame:
-        style "main_menu_frame"
+    # frame:
+    #     style "main_menu_frame"
 
     ## The use statement includes another screen inside this one. The actual
     ## contents of the main menu are in the navigation screen.
@@ -524,7 +644,7 @@ style main_menu_frame:
     xsize 560
     yfill True
 
-    background "gui/overlay/main_menu.png"
+    # background "gui/overlay/main_menu.png"
 
 style main_menu_vbox:
     xalign 1.0
@@ -552,14 +672,18 @@ style main_menu_version:
 ## This screen is intended to be used with one or more children, which are
 ## transcluded (placed) inside it.
 
+
+
 screen game_menu(title, scroll=None, yinitial=0.0):
+    tag menu
 
     style_prefix "game_menu"
 
-    if main_menu:
-        add gui.main_menu_background
-    else:
-        add gui.game_menu_background
+    # add main_menu_back at main_menu_animation
+    # if main_menu:
+        # add main_menu_animation
+    if not main_menu:
+        add game_menu_animated
 
     frame:
         style "game_menu_outer_frame"
@@ -605,8 +729,8 @@ screen game_menu(title, scroll=None, yinitial=0.0):
                 else:
 
                     transclude
-
-    use navigation
+    if not main_menu:
+        use navigation
 
     textbutton _("Return"):
         style "return_button"
@@ -636,7 +760,7 @@ style game_menu_outer_frame:
     bottom_padding 60
     top_padding 240
 
-    background "gui/overlay/game_menu.png"
+    # background "gui/overlay/game_menu.png"
 
 style game_menu_navigation_frame:
     xsize 560
@@ -666,7 +790,7 @@ style game_menu_label_text:
     yalign 0.5
 
 style return_button:
-    xpos gui.navigation_xpos
+    xalign gui.navigation_xalign
     yalign 1.0
     yoffset -60
 

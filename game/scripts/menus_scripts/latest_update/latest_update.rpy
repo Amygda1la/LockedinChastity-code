@@ -5,18 +5,22 @@ label new_content:
 
   "Sissy route (New)":
    $sissy = True
+   $persistent.active_route = "sissy"
    jump jamie_cheater
 
   "NTR route":
    $netorare = True
+   $persistent.active_route = "netorare"
    jump kim_touch
 
   "NTS route":
    $netorase = True
+   $persistent.active_route = "netorase"
    jump gaming_time
 
   "Yelena route (New)":
    $yelena = True
+   $persistent.active_route = "yelena"
    jump yelena_summer
 
   "Branch Select":

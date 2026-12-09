@@ -16937,18 +16937,22 @@ label branching:
 
         "Sissy Route":
             $ sissy = True
+            $persistent.active_route = "sissy"
             jump sissy_route
 
         "Netorase Route":
             $ netorase = True
+            $persistent.active_route = "netorase"
             jump nts_route
 
         "Netorare Route":
             $ netorare = True
+            $persistent.active_route = "netorare"
             jump ntr_route
 
         "Yelena Route":
             $ yelena = True
+            $persistent.active_route = "yelena"
             jump yelena_route
 
 
@@ -37727,7 +37731,7 @@ label goodbye:
     "The kind you find in a second hand store"
 
     "Raspberry beret"
-    
+
     "And if it was warm she wouldn't wear much more"
 
     menu:
