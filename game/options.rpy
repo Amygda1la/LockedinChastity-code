@@ -9,7 +9,6 @@
 ###############################################################################
 
 default preferences.fullscreen = True
-
 init python:
     config.keymap['screenshot'] = [
         'alt_K_s',
@@ -41,9 +40,8 @@ init python:
 
     # config.overlay_screens
     config.autosave_slots = 8
-    config.autosave_on_quit = False
-
-
+    config.autosave_on_quit = True
+define _game_menu_screen = "back_to_game"
 
 
 

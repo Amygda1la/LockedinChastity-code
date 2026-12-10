@@ -416,69 +416,133 @@ style quick_button_text:
 
 define navigation_back = "gui/menus/main_menu_center_back.webp"
 
+
+default first_button = None
+default last_button = None
+
+default confirm_quit = False
+default confirm_main_menu = False
+
+screen replay_or_gallery():
+    tag menu
+    use game_menu(_("Preferences"), scroll="viewport")
+    vbox:
+        style_prefix "navigation"
+        yalign 0.5
+        spacing gui.navigation_spacing
+        xalign gui.navigation_xalign
+        textbutton _("Gallery") action ShowMenu("gallery_B") at navigation_button_animation
+        if main_menu:
+            textbutton _("Replay Gallery") action ShowMenu("replay_gallery_B") at navigation_button_animation
+        # textbutton _("Return"):
+        #     yalign 0.7
+        #     # style "return_button"
+        #     action Return()
+        #     at navigation_button_animation
+
 screen navigation():
-    add navigation_back:
-        alpha 0.8
+    on "replace" action Hide ("thumbnail_info")
+    # add navigation_back:
+    #     alpha 0.8
     vbox:
         style_prefix "navigation"
         xalign gui.navigation_xalign
         yalign 0.7
-
+        # content "fill"
         spacing gui.navigation_spacing
-
         if main_menu:
-            # textbutton _("Continue") action [Function(route_remember, persistent.active_route),Start(persistent.continue_jump_label)]
-            # textbutton _("continue") action QuickLoad(confirm = False)
-            textbutton _("Continue") action FileLoad("1", "auto"):
-                default_focus True
-            textbutton _("Start") action Start()
-            textbutton _("New content") action Start("new_content")
+            textbutton _("Continue") action FileLoad("1", "auto") at navigation_button_animation
+            textbutton _("Start") action Start() at navigation_button_animation
+
+            textbutton _("New content") action Start("new_content") at navigation_button_animation
 
         else:
 
-            textbutton _("History") action ShowMenu("history")
+            textbutton _("History") action ShowMenu("history") at navigation_button_animation
 
-            textbutton _("Save") action ShowMenu("save")
+            textbutton _("Save") action ShowMenu("save") at navigation_button_animation
 
-        textbutton _("Load") action ShowMenu("load")
+        textbutton _("Load"):
+            at navigation_button_animation
+            default_focus True
+            action ShowMenu("load")
+        if renpy.get_screen("back_to_game"):
+            textbutton _("Gallery") action ShowMenu("gallery_B") at navigation_button_animation
+        else:
+            textbutton _("Gallery") action ShowMenu("replay_or_gallery") at navigation_button_animation
+        # if main_menu:
+        #     textbutton _("Replay Gallery") action ShowMenu("replay_gallery_B") at navigation_button_animation
 
-        textbutton _("Gallery") action ShowMenu("gallery_B")
-
-        if main_menu:
-            textbutton _("Replay Gallery") action ShowMenu("replay_gallery_B")
-
-        textbutton _("Preferences") action ShowMenu("preferences")
+        textbutton _("Preferences") action ShowMenu("preferences") at navigation_button_animation
 
         if _in_replay:
 
-            textbutton _("End Replay") action EndReplay(confirm=True)
+            textbutton _("End Replay") action EndReplay(confirm=False) at navigation_button_animation
 
         elif not main_menu:
+            if renpy.variant("pc"):
+            # textbutton _("Main Menu") action MainMenu() at navigation_button_animation
+             textbutton _("Main Menu" if not store.confirm_main_menu else "Confirm"):
+                if confirm_main_menu:
+                    action MainMenu(confirm = False)
+                    at button_confirmation_animation
+                else:
+                    action SetVariable("confirm_main_menu", True)
+                    at navigation_button_animation
+                unhovered SetVariable("confirm_main_menu", False)
+            else:
+                textbutton _("Main Menu") action MainMenu() at navigation_button_animation
 
-            textbutton _("Main Menu") action MainMenu()
 
-        textbutton _("About") action ShowMenu("about")
+        textbutton _("About") action ShowMenu("about") at navigation_button_animation
 
         if renpy.variant("pc") or (renpy.variant("web") and not renpy.variant("mobile")):
 
             ## Help isn't necessary or relevant to mobile devices.
-            textbutton _("Help") action ShowMenu("help")
+            textbutton _("Help") action ShowMenu("help") at navigation_button_animation
 
         if renpy.variant("pc"):
             ## The quit button is banned on iOS and unnecessary on Android and
             ## Web.
-            textbutton _("Quit") action Quit(confirm=not main_menu)
+            # textbutton _("Quit") action Quit(confirm=not main_menu) at navigation_button_animation
+                textbutton _("Quit" if not store.confirm_quit else "Confirm"):
+                    if confirm_quit:
+                        action Quit(confirm = not main_menu)
+                        at button_confirmation_animation
+                    else:
+                        action SetVariable("confirm_quit", True)
+                        at navigation_button_animation
+                    unhovered SetVariable("confirm_quit", False)
 
-style navigation_button is gui_button
+transform button_confirmation_animation:
+    ease 0.5 matrixcolor ColorizeMatrix("#000000","#000000")
+
+transform navigation_button_animation:
+        on hover:
+            ease 0.1 matrixcolor ColorizeMatrix("#ed1a84","#ed1a84")
+            pause 0.5
+            block:
+                # easein 2 matrixcolor TintMatrix("#ed1a84") * HueMatrix(value=180)
+                easein 1 matrixcolor ColorizeMatrix("#3ef763","#3ef763")
+                pause 0.5
+                easeout 1 matrixcolor ColorizeMatrix("#ed1a84","#ed1a84")
+                pause 0.5
+                repeat
+        on idle:
+            ease 0.2 matrixcolor ColorizeMatrix("#FFFFFF","#FFFFFF")
+
+
+
+style navigation_button is nevigation_button
 style navigation_button_text is gui_button_text
 
 style navigation_button:
     size_group "navigation"
     properties gui.button_properties("navigation_button")
-
 style navigation_button_text:
     properties gui.button_text_properties("navigation_button")
-
+    kerning 1.5
+    xalign 0.5
 
 ## Main Menu screen ############################################################
 ##
@@ -491,6 +555,7 @@ define yelena_fashion_timelapse = ["gui/menus/yelena_fashion_1.webp","gui/menus/
 define kim_diane_beach_timelapse = ["gui/menus/kim_diane_beach_1.webp","gui/menus/kim_diane_beach_2.webp","gui/menus/kim_diane_beach_3.webp","gui/menus/kim_diane_beach_4.webp","images/cges/camping/no seggs/nice view.webp"]
 define jamie_cat_timelapse = ["gui/menus/jamie_cat_1.webp","gui/menus/jamie_cat_2.webp","gui/menus/jamie_cat_3.webp","gui/menus/jamie_cat_4.webp","images/cges/0.55/no seggs/push down 1.webp","images/cges/0.55/no seggs/push down 2.webp"]
 define jamie_ponder_timelapse = ["gui/menus/jamie_ponder_1.webp","gui/menus/jamie_ponder_2.webp","gui/menus/jamie_ponder_3.webp","gui/menus/jamie_ponder_4.webp","images/cges/0.52/no seggs/jamie ponder/jamie ponder 2.webp","images/cges/0.52/no seggs/jamie ponder/jamie ponder 1.webp","images/cges/0.52/no seggs/jamie ponder/jamie ponder 3.webp","images/cges/0.52/no seggs/jamie ponder/jamie ponder 4.webp"]
+define plane_trio_timelapse = ["gui/menus/plane_trio_1_seats.webp","gui/menus/plane_trio_2_seats.webp","gui/menus/plane_trio_3_seats.webp","gui/menus/plane_trio_1_jamie.webp","gui/menus/plane_trio_2_jamie.webp","gui/menus/plane_trio_3_jamie.webp","gui/menus/plane_trio_4_jamie.webp","gui/menus/plane_trio_5_jamie.webp","gui/menus/plane_trio_1_kim.webp","gui/menus/plane_trio_3_kim.webp","gui/menus/plane_trio_4_kim.webp","gui/menus/plane_trio_5_kim.webp","gui/menus/plane_trio_1_yelena.webp","gui/menus/plane_trio_2_yelena.webp","gui/menus/plane_trio_3_yelena.webp","gui/menus/plane_trio_4_yelena.webp","gui/menus/plane_trio_5_yelena.webp","images/cges/0.52/no seggs/ky plane/ky plane 8.webp"]
 define gray_paper = "gui/menus/gray_paper.webp"
 define menu_shadows = "gui/menus/menu_purple_edges_shadows.webp"
 
@@ -599,20 +664,104 @@ transform game_menu_animated:
             repeat
 
 
+# transform gallery_or_replay_back:
+#     contains:
+#         contains:
+#             gray_paper
+
+#         contains:
+#             plane_trio_timelapse[4] with main_menu_dissolve
+#             pause 5
+#             plane_trio_timelapse[6] with main_menu_dissolve
+#             pause 5
+#             plane_trio_timelapse[7] with main_menu_dissolve
+#             pause 5
+#             plane_trio_timelapse[5] with main_menu_dissolve
+#             pause 5
+#             repeat
+#         contains:
+#             plane_trio_timelapse[0] with main_menu_dissolve
+#             pause 5
+#             plane_trio_timelapse[1] with main_menu_dissolve
+#             pause 5
+#             plane_trio_timelapse[2] with main_menu_dissolve
+#             pause 10
+#             repeat
+
+# transform kim_plane_timelapse:
+#     contains:
+#         plane_trio_timelapse[8] with Dissolve(0.5)
+#         pause 1
+#         plane_trio_timelapse[9] with Dissolve(0.5)
+#         pause 1
+#         plane_trio_timelapse[10] with Dissolve(0.5)
+#         pause 1
+#         plane_trio_timelapse[11] with Dissolve(0.5)
+#         pause 1
+
+# transform yelena_plane_timelapse:
+#     contains:
+#         plane_trio_timelapse[13] with main_menu_dissolve
+#         pause 5
+#         plane_trio_timelapse[14] with main_menu_dissolve
+#         pause 5
+#         plane_trio_timelapse[15] with main_menu_dissolve
+#         pause 5
+#         plane_trio_timelapse[16] with main_menu_dissolve
+#         pause 5
+
+# screen gallery_or_replay():
+#     zorder 1
+#     tag menu
+#     # on "show" action [("Hide","menu_back",main_menu_dissolve),("Show", "gallery_or_replay_back")]
+#     add gallery_or_replay_back
+
+#     fixed:
+#         xpos 800
+#         xsize 700
+#         ysize 1440
+#         imagebutton:
+#             action ShowMenu("gallery_B")
+#             idle plane_trio_timelapse[13]
+#             hover yelena_plane_timelapse
+#     fixed:
+#         xpos 0
+#         xsize 700
+#         ysize 1440
+#         imagebutton:
+#             action ShowMenu("replay_gallery_B")
+#             idle plane_trio_timelapse[8]
+#             hover kim_plane_timelapse
+
+#     textbutton _("Return"):
+#         style "return_button"
+#         action Return()
+
+
 screen menu_back():
     zorder -10
     add main_menu_animation
 
+#### dumbassssssss optimization shenanigan ####
+init python:
+
+    def predict_images():
+        image_lists = [yelena_fashion_timelapse, kim_diane_beach_timelapse, jamie_cat_timelapse, jamie_ponder_timelapse]
+        for image_list in image_lists:
+            for image_path in image_list:
+                renpy.start_predict(image_path)
+        renpy.start_predict(gray_paper)
+        renpy.start_predict(menu_shadows)
+####
 
 screen main_menu():
-
     ## This ensures that any other menu screen is replaced.
     tag menu
-
-    on "show" action Show("menu_back")
+    on "show" action [Show("menu_back"), Function(predict_images)]
+    # on "show" action Show("menu_back")
     on "hide"  action Hide("menu_back")
+
     # add gui.main_menu_background
-    # add main_menu_animation
     # add main_menu_animation
     ## This empty frame darkens the main menu.
     # frame:
@@ -647,11 +796,9 @@ style main_menu_frame:
     # background "gui/overlay/main_menu.png"
 
 style main_menu_vbox:
-    xalign 1.0
-    xoffset -40
-    xmaximum 1600
-    yalign 1.0
-    yoffset -40
+    xalign 0.5
+    xmaximum 1000
+    yalign 0.1
 
 style main_menu_text:
     properties gui.text_properties("main_menu", accent=True)
@@ -673,17 +820,24 @@ style main_menu_version:
 ## transcluded (placed) inside it.
 
 
+screen back_to_game():
+    tag menu
+    use game_menu("Menu")
+
+
+screen game_menu_screen():
+    add game_menu_animated
+
 
 screen game_menu(title, scroll=None, yinitial=0.0):
     tag menu
-
     style_prefix "game_menu"
 
     # add main_menu_back at main_menu_animation
     # if main_menu:
         # add main_menu_animation
     if not main_menu:
-        add game_menu_animated
+        use game_menu_screen
 
     frame:
         style "game_menu_outer_frame"
@@ -729,13 +883,13 @@ screen game_menu(title, scroll=None, yinitial=0.0):
                 else:
 
                     transclude
-    if not main_menu:
+    if not main_menu and renpy.get_screen("back_to_game"):
         use navigation
 
     textbutton _("Return"):
         style "return_button"
-
         action Return()
+        at navigation_button_animation
 
     label title
 
@@ -1001,7 +1155,6 @@ style slot_button_text:
 screen preferences():
 
     tag menu
-
     use game_menu(_("Preferences"), scroll="viewport"):
 
         vbox:

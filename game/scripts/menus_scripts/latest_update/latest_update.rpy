@@ -28,23 +28,23 @@ label new_content:
   "Return":
    return
 
-transform bubble_size:
- size (550,310)
- zoom 1
-transform bubble_hover:
- zoom 1.2
- ease 0.2 zoom 1
- size (550,310)
-transform bubble_anim(x,y,start_wait,alive_wait):
- align (x,y)
- alpha 0
- block:
-  pause start_wait
-  ease 0.7 alpha 1
-  pause alive_wait
-  ease 0.7 alpha 0
-  pause 2
-  repeat
+# transform bubble_size:
+#  size (550,310)
+#  zoom 1
+# transform bubble_hover:
+#  zoom 1.2
+#  ease 0.2 zoom 1
+#  size (550,310)
+# transform bubble_anim(x,y,start_wait,alive_wait):
+#  align (x,y)
+#  alpha 0
+#  block:
+#   pause start_wait
+#   ease 0.7 alpha 1
+#   pause alive_wait
+#   ease 0.7 alpha 0
+#   pause 2
+#   repeat
 # screen latest_updates:
 #  default show_jamie = False
 #  tag menu
